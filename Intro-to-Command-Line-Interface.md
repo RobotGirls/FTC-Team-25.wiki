@@ -95,6 +95,7 @@ Go back to your home directory
 $ cd ..
 ~~~
 - The `..` here refers to the previous directory, or "up" one directory. Since you created `test_dir` in your home directory and changed into the `test_dir` directory, going up one directory would return you back to your home directory
+- Other ways to navigate to your home directory are `cd ~` or simply `cd`
 
 List the contents of another directory:
 ~~~
