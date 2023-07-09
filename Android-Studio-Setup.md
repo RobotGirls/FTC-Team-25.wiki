@@ -1,6 +1,3 @@
-# How to install and configure tkdiff
-TODO
-
 # How to install JDK and Android Studio
 1. Check the list of system requirements on the [Android developer’s website](https://developer.android.com/studio/install) to verify that your system satisfies the list of minimum requirements 
 1. [Android Studio Download](https://developer.android.com/studio)
@@ -17,6 +14,9 @@ TODO
 - Open Android Studios
 - Click on Configure->Check for Updates
 - Update and Restart
+
+# How to install and configure tkdiff
+TODO
 
 # How to install Java SDK and SRE
 TODO
