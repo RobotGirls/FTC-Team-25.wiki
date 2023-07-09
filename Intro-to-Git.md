@@ -1,9 +1,8 @@
 # What is Git?
 Git is a source code management system. Git helps software developers to work together and maintain a complete history of their work.
-
-* Allows developers to work simultaneously.
-* Does not allow overwriting each other’s changes.
-* Maintains a history of every version.
+- Allows developers to work simultaneously.
+- Does not allow overwriting each other’s changes.
+- Maintains a history of every version.
 
 # Initial Setup
 The most common way to use Git is via a command-line program called git, which lets us transform an ordinary Unix directory into a repository (or repo for short) that enables us to track changes to our project.
