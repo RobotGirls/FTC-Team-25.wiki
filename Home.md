@@ -5,8 +5,7 @@ Rookie Resources
 
 Getting Started
 - [GitHub and Android Studio Setup](https://github.com/RobotGirls/FTC-Team-25/wiki/GitHub-and-Android-Studio-Setup)
-- ADB Setup
-
+- [ADB Setup](https://github.com/RobotGirls/FTC-Team-25/wiki/ADB-Setup)
 
 General Resources
-- Git Workflow
+- [Git Workflow]()
