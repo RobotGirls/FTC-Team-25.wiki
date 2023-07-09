@@ -4,16 +4,14 @@ Git is a source code management system. Git helps software developers to work to
 - Does not allow overwriting each other’s changes.
 - Maintains a history of every version.
 
+The most common way to use Git is via a command line program called git, which lets us transform an ordinary Unix directory into a repository (or repo for short) that enables us to track changes to our project.
+
 # Initial Setup
-The most common way to use Git is via a command-line program called git, which lets us transform an ordinary Unix directory into a repository (or repo for short) that enables us to track changes to our project.
-
-One-time global configuration settings.
-
+One-time global configuration settings:
 ~~~
 $ git config --global user.name "Your Name"
 $ git config --global user.email your.email@example.com
 ~~~
-
 These configuration settings allow Git to identify your changes by name and email address, which is especially helpful when collaborating with others. Note that the name and email you use will be viewable in any projects you make public, so don’t expose any information you’d rather keep private.
 
 # Exercises
@@ -22,7 +20,6 @@ Let's get familiar with basic Git commands before moving on.
 $ git help
 ~~~
 Note that all Git commands consist of the command-line program git followed by the name of the command.
-
 
 Git stores global configuration settings in a hidden text file located in your home directory. Inspect the file ~/.gitconfig with VI.
 
