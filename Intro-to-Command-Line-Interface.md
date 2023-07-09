@@ -118,6 +118,7 @@ $ ls ./test_dir
 ~~~
 - You can use `ls` on directories other than the current one you're in, you just have to know the path of that directory
 
+## Clean up your test files
 Remove the test file you created:
 ~~~
 $ rm ./test_file
