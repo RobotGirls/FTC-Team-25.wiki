@@ -24,7 +24,7 @@ Not sure what command line is? See [Intro to Command Line Interface](https://git
 ### How to set up .bashrc and .bashrc_profile
 1. Open a terminal window and make a FIRST directory by typing the following:
    - mkdir ~/Desktop/FIRST
-1. Change directory (cd) to the FIRST directory
+2. Change directory (cd) to the FIRST directory
    - cd ~/Desktop/FIRST
 1. Clone the java-rnrr/software repository
    - git clone https://github.com/java-rnrr/software.git
