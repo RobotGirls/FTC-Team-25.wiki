@@ -46,6 +46,7 @@ $ pwd
 ~~~
 - You should see the path now looks like your home directory with a `/test_dir` added at the end.
 
+## Create and remove files
 List out the contents of the directory:
 ~~~
 $ ls
@@ -77,12 +78,26 @@ $ more ./test_file
 ~~~
 - Other ways to print out contents of files are `cat` or `less`. If you're interested, Google these terms to learn the differences
 
+## Move around files
 Copy your file:
 ~~~
 $ cp ./test_file ./test_file_2
 ~~~
 - If you list out the contents of the directory, you should see both `test_file` and `test_file_2`
 - If you print out the contents of `test_file_2`, you'll see it's the same as that in `test_file`
+
+Move one file to another directory:
+~~~
+$ mv ./test_file ~/
+~~~
+- The `~` here refers to the home directory
+- If you list out the contents of the current directory, you'll see that `test_file` seems to have disappeared
+
+List out the contents of the home directory:
+~~~
+$ ls ~
+~~~
+- You'll see that `test_file` has been moved there instead
 
 Remove the copied file:
 ~~~
@@ -105,10 +120,9 @@ $ ls ./test_dir
 
 Remove the test file you created:
 ~~~
-$ rm ./test_dir/test_file
+$ rm ./test_file
 ~~~
-- Same as with the `ls` command, you can also remove files in directories other than the current one you're in
-- If you list the contents of `test_dir`, you'll see that `test_file` has been removed
+- If you list the contents of your home directory, you'll see that `test_file` has been removed
 
 Remove the test directory you created:
 ~~~
