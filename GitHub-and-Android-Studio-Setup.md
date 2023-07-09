@@ -14,7 +14,7 @@ Congratulations! You have successfully created your GitHub account.
 
 # Set up environment (copying .bashrc and .bash_profile)
 Not sure what command line is? See [Intro to Command Line Interface](https://github.com/RobotGirls/FTC-Team-25/wiki/Intro-to-Command-Line-Interface)
-### What are .bashrc and .bash_profile
+### What are .bashrc and .bash_profile?
 - Both .bashrc and .bash_profile set up and customize your command line environment. This is where you can put keyboard shortcuts or path variables
   - .bashrc is run when you start a new bash instance, like when you type /bin/bash in a terminal (non-login shell)
     - This file contains things that you need in every shell you open, like aliases, functions, etc. These 'per shell' session items are not inherited from the environment
@@ -65,6 +65,9 @@ Follow GitHub's instructions on [how to add a new SSH key](https://docs.github.c
    - git checkout master-25-rr
    - git checkout master-5218-rr
 
+# How to install and configure tkdiff
+TODO
+
 # How to install JDK and Android Studio
 1. Check the list of system requirements on the [Android developer’s website](https://developer.android.com/studio/install) to verify that your system satisfies the list of minimum requirements 
 1. [Android Studio Download](https://developer.android.com/studio)
@@ -77,7 +80,11 @@ Follow GitHub's instructions on [how to add a new SSH key](https://docs.github.c
   - [FTC Tutorials: Android Studio Setup and Installation](https://www.youtube.com/watch?v=uTjYo9w0TaY&ab_channel=SwerveRobotics)
     - If the tutorial is moving too fast, turn on closed-captioning (CC) and use the settings to slow the speed to 0.75 or even 0.5
   
-# How to update Android Studios
+## How to update Android Studios
 - Open Android Studios
 - Click on Configure->Check for Updates
 - Update and Restart
+
+# How to install Java SDK and SRE
+TODO
+- If PC update path, c:'Program Files'
