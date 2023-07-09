@@ -8,4 +8,4 @@ Getting Started
 - [ADB Setup](https://github.com/RobotGirls/FTC-Team-25/wiki/ADB-Setup)
 
 General Resources
-- [Git Workflow]()
+- [Git Workflow](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Workflow)
