@@ -1,7 +1,7 @@
 Rookie Resources
 - [Intro to Command Line Interface](https://github.com/RobotGirls/FTC-Team-25/wiki/Intro-to-Command-Line-Interface)
-- [Intro to Git](https://github.com/RobotGirls/FTC-Team-25/wiki/Intro-to-Git)
 - [Intro to Java](https://github.com/RobotGirls/FTC-Team-25/wiki/Intro-to-Java)
+- [Intro to Git](https://github.com/RobotGirls/FTC-Team-25/wiki/Intro-to-Git)
 
 Getting Started
 - [GitHub and Android Studio Setup](https://github.com/RobotGirls/FTC-Team-25/wiki/GitHub-and-Android-Studio-Setup)
