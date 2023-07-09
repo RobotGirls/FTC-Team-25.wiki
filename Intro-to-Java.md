@@ -4,7 +4,7 @@ Java is a high-level, class-based, object-oriented programming language.
 - High-level programming languages abstract details of the computer. These languages take more memory and are less efficient, but they make it easier for humans to understand and debug
 
 ## Exercises
-These sites below that can help explain some basic concepts. The sites also include short exercises that give you a chance to play around and familiarize yourself with how it all works. Feel free to look through the other pages on the site, I'm just highlighting a few that I think will be most helpful
+These sites below that can help explain some basic concepts. The best way to understand programming is to just play around with it, so these sites also include short exercises that can help you familiarize yourself with how it all works. Feel free to look through the other pages on the site, I'm just highlighting a few that I think will be most helpful
 
 ### Introductory concepts
 - [What does a Java program look like?](https://www.w3schools.com/java/java_syntax.asp)
