@@ -13,6 +13,7 @@
 Congratulations! You have successfully created your GitHub account.
 
 # Set up environment (copying .bashrc and .bash_profile)
+Not sure what command line is? See [Intro to Command Line Interface](https://github.com/RobotGirls/FTC-Team-25/wiki/Intro-to-Command-Line-Interface)
 ### What are .bashrc and .bash_profile
 - Both .bashrc and .bash_profile set up and customize your command line environment. This is where you can put keyboard shortcuts or path variables
   - .bashrc is run when you start a new bash instance, like when you type /bin/bash in a terminal (non-login shell)
