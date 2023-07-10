@@ -43,6 +43,7 @@ Not sure what command line is? See [Intro to Command Line Interface](https://git
 
 # How to set up your GitHub SSH keys
 SSH keys make it easier to connect to GitHub with providing your username and password every time you need to clone or push to a repo.
+
 Follow GitHub's instructions on [how to add a new SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 
 # How to download (clone) team repositories from GitHub (FTC, terkel, FTC-Team-25/FTC-Team-5218)
