@@ -19,7 +19,7 @@ There are two modes to vi
 | O | open a line above current line and insert text |
 | `<ESC>` | to switch back to command mode from insert mode |
 
-[VI Modes and Commands](http://rcsg-gsir.imsb-dsgi.nrc-cnrc.gc.ca/documents/basic/node168.html)
+To see a full list of commands, check out [VI Modes and Commands](http://rcsg-gsir.imsb-dsgi.nrc-cnrc.gc.ca/documents/basic/node168.html)
 
 # Exercises
 Remember:
