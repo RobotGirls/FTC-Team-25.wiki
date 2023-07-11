@@ -24,7 +24,6 @@ To be added: information from java-rnrr Wiki
 - RNRR Software Training: VI Editor Training
 - RNRR Software Training: zAdvancedLesson1
 - Switch Statements, Gamepad Task, Servos
-- VI Editor Training
 - Vuforia Practice
 - zAdvancedLesson1
 
