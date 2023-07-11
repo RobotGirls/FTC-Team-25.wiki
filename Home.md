@@ -11,17 +11,20 @@ Getting Started
 General Resources
 - [Git Workflow](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Workflow)
 
-Four Wheel Auto Dead Reckon Path
-Four Wheel Auto Mecanum Geared Drivetrain
-Four Wheel Drive
-Four Wheel Mecanum Teleop
-FTC Machine Learning Toolchain Notes
-Getting Started with Tensor Flow
-Rev Control Hub
-RNRR Software Training
-RNRR Software Training: VI Editor Training
-RNRR Software Training: zAdvancedLesson1
-Switch Statements, Gamepad Task, Servos
-VI Editor Training
-Vuforia Practice
-zAdvancedLesson1
+To be added: information from java-rnrr Wiki
+- Four Wheel Auto Dead Reckon Path
+- Four Wheel Auto Mecanum Geared Drivetrain
+- Four Wheel Drive
+- Four Wheel Mecanum Teleop
+- FTC Machine Learning Toolchain Notes
+- Getting Started with Tensor Flow
+- Rev Control Hub
+- RNRR Software Training
+- RNRR Software Training: VI Editor Training
+- RNRR Software Training: zAdvancedLesson1
+- Switch Statements, Gamepad Task, Servos
+- VI Editor Training
+- Vuforia Practice
+- zAdvancedLesson1
+
+Also to be added: information from RNRR Software Training website
