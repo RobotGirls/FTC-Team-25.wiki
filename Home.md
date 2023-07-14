@@ -18,7 +18,7 @@ FTC Links
 - [FTC Tricks](https://ftc-tricks.com/)
 - [Robot Building Resources](https://www.firstinspires.org/node/5181)
 - [Programming Resources](https://www.firstinspires.org/resource-library/ftc/technology-information-and-resources)
-- [FTC Software Development Kit SDK)](http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html)
+- [FTC Software Development Kit (SDK)](http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html)
 
 To be added: information from java-rnrr Wiki
 - Four Wheel Auto Dead Reckon Path
