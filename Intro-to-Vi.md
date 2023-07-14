@@ -7,15 +7,11 @@ There are two modes to vi
 - Insert mode 
   - Insert is only for inserting text into a file.
   - Using i, I, a, A, cw, o, O, or R will place you into insert mode from command mode.
+- The easiest thing to do if you get confused in Vi is to press `ESC` a couple of times and start over with what you were doing
 
 For common vi commands, see [Vi Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Vi-Quick-Reference)
 
-# Exercises
-Remember:
-- The vi editor uses "modes" 
-- The easiest thing to do if you get confused in Vi is to press `ESC` a couple of times and start over with what you were doing
-
-## Create a file using vi
+# Create a file using vi
 Open a terminal and and the command prompt, type:
 ~~~
 $ cd
@@ -40,7 +36,7 @@ $ cd
 $ cp ~/Desktop/FIRST/software/vi_playground my_playground
 ~~~
 
-## Navigation, copy/paste and editing in vi
+# Navigation, copy/paste and editing in vi
 Edit the file, but start at the bottom of the file:
 ~~~
 $ vi + my_playground 
@@ -72,7 +68,7 @@ Save the file, but don’t exit:
 - `:w`
 - Press `ENTER`
 
-## Copying and pasting text
+# Copying and pasting text
 
 Go to line 12, copy 3 lines of text, go to the bottom of the file, place the text there:
 - Press `ESC` (go to command mode)
@@ -112,6 +108,7 @@ $ cd
 $ vi my_playground
 ~~~
 
+# Exercises
 In this file practice some of the following items:
 - Moving around:
   - By word  (w or b)
@@ -127,7 +124,7 @@ In this file practice some of the following items:
   - Search for items backwards and forwards (?string or /string)
   - Replacing text  (:%s/pattern /string /flags)
 
-# Additional Practice
+## Additional exercises
 - [Practice VI using openvim](https://www.openvim.com/)
 - [Practice using VIM Adventures](https://vim-adventures.com/)
 
