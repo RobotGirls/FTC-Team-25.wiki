@@ -1,4 +1,4 @@
-vi is a text editor. Although most of your code will be edited in Android Studio, it's helpful to know how to make quick edits in vi.
+vi is a text editor. Although most of your FTC code will be edited in Android Studio, it's helpful to know how to make quick edits in vi.
 
 There are two modes to vi
 - Command mode 
