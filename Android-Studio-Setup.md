@@ -18,9 +18,6 @@
 - Click on Configure->Check for Updates
 - Update and Restart
 
-# How to install and configure tkdiff
-TODO
-
 # How to install Java SDK and SRE
 TODO
 - If PC update path, c:'Program Files'
