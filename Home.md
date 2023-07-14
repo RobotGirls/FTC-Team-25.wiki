@@ -51,7 +51,6 @@ Also to be added: information from RNRR Software Training website
 - How to Get Rid of Extraneous OpModes
 - arduino servo tester
 - First OpMode
-- tkdiff windows
 - Accelerometer
 - PI
 - REV Hub
