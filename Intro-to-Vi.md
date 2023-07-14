@@ -1,4 +1,3 @@
-# What is vi?
 vi is a text editor. Although most of your code will be edited in Android Studio, it's helpful to know how to make quick edits in vi.
 
 There are two modes to vi
@@ -8,6 +7,8 @@ There are two modes to vi
 - Insert mode 
   - Insert is only for inserting text into a file.
   - Using i, I, a, A, cw, o, O, or R will place you into insert mode from command mode.
+
+For common vi commands, see [Vi Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Vi-Quick-Reference)
 
 # Exercises
 Remember:
