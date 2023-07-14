@@ -14,6 +14,12 @@ General Resources
 - [Git Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Quick-Reference)
 - [Vi Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Vi-Quick-Reference)
 
+FTC Links
+- [FTC Tricks](https://ftc-tricks.com/)
+- [Robot Building Resources](https://www.firstinspires.org/node/5181)
+- [Programming Resources](https://www.firstinspires.org/resource-library/ftc/technology-information-and-resources)
+- [FTC Software Development Kit SDK)](http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html)
+
 To be added: information from java-rnrr Wiki
 - Four Wheel Auto Dead Reckon Path
 - Four Wheel Auto Mecanum Geared Drivetrain
@@ -34,9 +40,6 @@ Also to be added: information from RNRR Software Training website
 - DeadReckon and IMU Notes
 - Control Schemes
 - FTC Block Programming
-- FTC SDK Info
-- FTC Resources
-- FTC Tricks
 - encoders
 - Robot Log
 - Config Dashboard
