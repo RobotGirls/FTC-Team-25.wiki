@@ -10,7 +10,7 @@ Getting Started
 - [ADB Setup](https://github.com/RobotGirls/FTC-Team-25/wiki/ADB-Setup)
 
 General Resources
-- [Git Workflow](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Workflow)
+- [Git Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Quick-Reference)
 
 To be added: information from java-rnrr Wiki
 - Four Wheel Auto Dead Reckon Path
