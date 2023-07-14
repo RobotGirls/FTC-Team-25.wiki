@@ -10,7 +10,9 @@ Getting Started
 - [ADB Setup](https://github.com/RobotGirls/FTC-Team-25/wiki/ADB-Setup)
 
 General Resources
+- [Unix Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Unix-Quick-Reference)
 - [Git Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Quick-Reference)
+- [Vi Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Vi-Quick-Reference)
 
 To be added: information from java-rnrr Wiki
 - Four Wheel Auto Dead Reckon Path
@@ -28,16 +30,15 @@ To be added: information from java-rnrr Wiki
 - zAdvancedLesson1
 
 Also to be added: information from RNRR Software Training website
-- Award stuff
-- REV kit info
-- phone and webcam stuff
-- 2021 notes
 - Tensor Flow Machine Learning
 - DeadReckon and IMU Notes
 - Control Schemes
-- Roster and Other RNRR Info
-- myURL
+
 - FTC Block Programming
+- FTC SDK Info
+- FTC Resources
+- FTC Tricks
+
 - encoders
 - Robot Log
 - Config Dashboard
@@ -46,20 +47,15 @@ Also to be added: information from RNRR Software Training website
 - servoCalibrate
 - Doge CV
 - Relic Vuforia
-- Mac Add branch name
 - How to Get Rid of Extraneous OpModes
-- GIT Stuff
 - arduino servo tester
-- UNIX commands
-- FTC SDK Info
 - First OpMode
 - tkdiff windows
 - Accelerometer
 - PI
-- Untitled page
-- whiteboard
 - REV Hub
-- FTC Resources
+- REV kit info
+- Untitled page (PID)
 - Restart and Troubleshooting
 - mecanum wheel direction
 - Vuforia
@@ -67,6 +63,9 @@ Also to be added: information from RNRR Software Training website
 - PID
 - Debugging
 - Load RC and DS app using adb
-- Useful Cheatsheets
-- FTC Tricks
 - robot configs as resources
+
+- Award stuff
+- phone and webcam stuff
+- 2021 notes
+- Roster and Other RNRR Info
