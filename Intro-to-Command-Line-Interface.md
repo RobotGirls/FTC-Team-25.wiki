@@ -1,5 +1,7 @@
 Whether you're using a Mac or PC, we usually use the graphical user interface to click around, open files, move stuff around, etc. There's another way to navigate a computer called the command line, which is a text-based interface. Programmers frequently use command line because it's faster and easier to navigate (sometimes) so here are some basics to get you started:
 
+For a list of common commands and other links, see [Unix Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Unix-Quick-Reference)
+
 # How to open a terminal
 - On a Mac computer:
   - Click the Launchpad icon in the Dock. Type "Terminal" in the search field, then click "Terminal"
