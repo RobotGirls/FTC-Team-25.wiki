@@ -215,7 +215,17 @@ At this point, we’re ready to commit our changes. We have used both the -a and
 [java-tutorials (dev)]$ git commit -am "Commit message"
 ~~~
 
-The git log command shows only the commit messages, which makes for a compact display but isn’t particularly detailed. Verify by running `git log -p` that the `-p` option shows the full diffs represented by each commit.
+The `git log` command shows only the commit messages, which makes for a compact display but isn’t particularly detailed. Verify by running `git log -p` that the `-p` option shows the full diffs represented by each commit.
 ~~~
 $ git log -p
 ~~~
+
+# Other definitions
+- The remote git repository you cloned from is by default called "origin"
+  - When a repo is cloned, it has a default remote called origin that points to your fork on GitHub (for example, https://github.com/odacindy/terkel), not the original repo it was forked from (which was from github.com/cmacfarl/terkel)
+  - You use upstream to fetch from the original repo to keep your local copy in sync with the project you want to contribute to
+- HEAD is the snapshot of your last commit. HEAD can point to any commit, it does not need to be the last commit in any branch.
+  - When HEAD points to a commit that is not the last commit in a branch, that is a "detached HEAD".
+
+# Quick Reference
+Looking for the most common Git commands? See [Git Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Quick-Reference)
