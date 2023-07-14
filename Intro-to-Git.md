@@ -1,4 +1,3 @@
-# What is Git?
 Git is a source code management system. Git helps software developers to work together and maintain a complete history of their work.
 - Allows developers to work simultaneously.
 - Does not allow overwriting each other’s changes.
@@ -6,7 +5,9 @@ Git is a source code management system. Git helps software developers to work to
 
 The most common way to use Git is via a command line program called git, which lets us transform an ordinary Unix directory into a repository (or repo for short) that enables us to track changes to our project.
 
-## Git workflow
+For common git commands, see [Git Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Quick-Reference)
+
+# Git workflow
 ![Git Flow](https://i.redd.it/nm1w0gnf2zh11.png)
 
 Other visualization resources:
@@ -226,6 +227,3 @@ $ git log -p
   - You use upstream to fetch from the original repo to keep your local copy in sync with the project you want to contribute to
 - HEAD is the snapshot of your last commit. HEAD can point to any commit, it does not need to be the last commit in any branch.
   - When HEAD points to a commit that is not the last commit in a branch, that is a "detached HEAD".
-
-# Quick Reference
-Looking for the most common Git commands? See [Git Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Quick-Reference)
