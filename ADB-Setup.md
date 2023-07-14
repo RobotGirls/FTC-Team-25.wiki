@@ -41,5 +41,5 @@ ADB is included in the Android SDK Platform-Tools package. You can download this
 
 # Troubleshooting 
 - If you are having trouble with the connection, try "adb disconnect" and redo the adb commands above
-  - If another computer was previously connected to the same IP (10.0.xxx.xxx) that can be found under settings->wifi->gearSettings, then they must do a 'adb disconnect 10.0.xxx.xxx' or just an 'adb disconnect' which disconnects all devices
+  - If another computer was previously connected to the same IP (10.0.xxx.xxx) that can be found under Settings -> WiFi -> gearSettings, then they must do a 'adb disconnect 10.0.xxx.xxx' or just an 'adb disconnect' which disconnects all devices
   - There was a case where the 'adb connect 10.0.xx.xxx' was successful, when the phone was connected, but once it was disconnected, then it couldn't find the connection. So first we checked 'adb devices' (while the phone was disconnected) and it found the device, then re-did the 'adb connect 10.0.xx.xxx' and it worked
