@@ -215,29 +215,7 @@ At this point, we’re ready to commit our changes. We have used both the -a and
 [java-tutorials (dev)]$ git commit -am "Commit message"
 ~~~
 
-## Final Exercises
 The git log command shows only the commit messages, which makes for a compact display but isn’t particularly detailed. Verify by running `git log -p` that the `-p` option shows the full diffs represented by each commit.
-
 ~~~
 $ git log -p
 ~~~
-
-# Summary
-Important commands from this section are summarized in Table below
-
-| Command	| Description	         | Example          |
-| --------------- | ------------------------ |------------------ |
-| `git help`	| Get help on a command	 | `$ git help push` |
-| `git config`	| Configure Git	         | `$ git config --global …` |
-| `source <file>`	| Activate Bash changes	 | `$ source ~/.bash_profile` |
-| `mkdir -p`	| Make intermediate directories as necessary	| `$ mkdir -p java-tutorials/basics` |
-| `git status`	| Show the status of the repository	| `$ git status` |
-| `touch <name>`	| Create empty file	| `$ touch foo` |
-| `git add -A`	| Add all files or directories to staging area	| `$ git add -A` |
-| `git add <name>` | Add given file or directory to staging area	| `$ git add foo` |
-| `git commit -m`	| Commit staged changes with a message	| `$ git commit -m "Add thing"` |
-| `git commit -am`	| Stage and commit changes with a message	| `$ git commit -am "Add thing"` |
-| `git diff`	| Show diffs between commits, branches, etc.	| `$ git diff` |
-| `git commit --amend`	| Amend the last commit	| `$ git commit --amend` |
-| `git show <SHA>`	| Show diff vs. the SHA	| `$ git show fb738e…` |
-| `git checkout -b <branch name>` | Create a branch | `$ git checkout -b dev` |
