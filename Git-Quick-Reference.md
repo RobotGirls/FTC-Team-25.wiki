@@ -76,3 +76,7 @@ To revert uncommited changes:
 | `git diff` | Show diffs between commits, branches, etc. | `$ git diff` |
 | `git commit --amend` | Amend the last commit | `$ git commit --amend` |
 | `git show <SHA>` | Show diff vs. the SHA | `$ git show fb738e…` |
+
+- https://www.git-tower.com/blog/git-cheat-sheet/
+- https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet
+- https://git-scm.com/docs
