@@ -28,3 +28,51 @@ To be added: information from java-rnrr Wiki
 - zAdvancedLesson1
 
 Also to be added: information from RNRR Software Training website
+- Award stuff
+- REV kit info
+- phone and webcam stuff
+- 2021 notes
+- Tensor Flow Machine Learning
+- DeadReckon and IMU Notes
+- Control Schemes
+- BASH Stuff
+- GIT cheatsheet
+- Roster and Other RNRR Info
+- myURL
+- FTC Block Programming
+- JDK and Android Studio Install
+- encoders
+- ADB for remote connection
+- Robot Log
+- Config Dashboard
+- April Tags and OpenCV
+- road runner
+- servoCalibrate
+- Doge CV
+- Relic Vuforia
+- Mac Add branch name
+- How to Get Rid of Extraneous OpModes
+- Download SDK
+- GIT Stuff
+- arduino servo tester
+- UNIX commands
+- Android Studio
+- FTC SDK Info
+- First OpMode
+- tkdiff windows
+- Accelerometer
+- PI
+- Untitled page
+- whiteboard
+- REV Hub
+- FTC Resources
+- Restart and Troubleshooting
+- mecanum wheel direction
+- Vuforia
+- Balancing
+- PID
+- Debugging
+- Load RC and DS app using adb
+- Useful Cheatsheets
+- FTC Tricks
+- robot configs as resources
