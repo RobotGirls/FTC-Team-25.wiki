@@ -139,5 +139,10 @@ In this file practice some of the following items:
   - Replacing text  (:%s/pattern /string /flags)
 
 # Additional Practice
-* [Practice VI using openvim](https://www.openvim.com/)
-* [Practice using VIM Adventures](https://vim-adventures.com/)
+- [Practice VI using openvim](https://www.openvim.com/)
+- [Practice using VIM Adventures](https://vim-adventures.com/)
+
+# Quick Reference
+- http://www.lagmonster.org/docs/vi.html
+- https://ryanstutorials.net/linuxtutorial/cheatsheetvi.php
+- https://www.thegeekdiary.com/basic-vi-commands-cheat-sheet/
