@@ -9,18 +9,6 @@ There are two modes to vi
   - Insert is only for inserting text into a file.
   - Using i, I, a, A, cw, o, O, or R will place you into insert mode from command mode.
 
-| Command | Description |
-| ----------- | ----------- |
-| i | insert text before cursor |
-| a | insert text after cursor |
-| I | insert text at beginning of current line |
-| A | insert text after end of current line |
-| o | open a line below current line and insert text |
-| O | open a line above current line and insert text |
-| `<ESC>` | to switch back to command mode from insert mode |
-
-To see a full list of commands, check out [VI Modes and Commands](http://rcsg-gsir.imsb-dsgi.nrc-cnrc.gc.ca/documents/basic/node168.html)
-
 # Exercises
 Remember:
 - The vi editor uses "modes" 
@@ -142,7 +130,3 @@ In this file practice some of the following items:
 - [Practice VI using openvim](https://www.openvim.com/)
 - [Practice using VIM Adventures](https://vim-adventures.com/)
 
-# Quick Reference
-- http://www.lagmonster.org/docs/vi.html
-- https://ryanstutorials.net/linuxtutorial/cheatsheetvi.php
-- https://www.thegeekdiary.com/basic-vi-commands-cheat-sheet/
