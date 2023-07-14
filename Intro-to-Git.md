@@ -14,7 +14,7 @@ Other visualization resources:
 * [Git School Demos](http://git-school.github.io/visualizing-git/#upstream-changes)
 * [Working Tree Visualization](http://ndpsoftware.com/git-cheatsheet.html)
 
-# Initial setup
+# Config file
 Not sure what command line is? See [Intro to Command Line Interface](https://github.com/RobotGirls/FTC-Team-25/wiki/Intro-to-Command-Line-Interface)
 Haven't set up your Git environment yet? See [Git Setup](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Setup)
 
@@ -26,7 +26,7 @@ $ git config --global user.email your.email@example.com
 - These configuration settings allow Git to identify your changes by name and email address, which is especially helpful when collaborating with others. Note that the name and email you use will be viewable in any projects you make public, so don’t expose any information you’d rather keep private.
 - Git stores global configuration settings in a hidden text file located in your home directory. Display hidden files with `ls -al`. Inspect the file `~/.gitconfig` with vi.
 
-# Walkthrough
+# Clone and work on a repo
 Let's clone a repository for practice space
 ~~~
 $ cd ~/Desktop/FIRST (or use your gofirst alias)
@@ -41,8 +41,6 @@ Recall that you can use tab completion when changing directories, so in real lif
 
 [java-tutorials (dev)]$ git status
 On branch master
-
-## Add and commit a new file
 
 Untracked files:
   (use "git add <file>..." to include in what will be committed)
@@ -70,8 +68,6 @@ We can see the result of `git add` by running git status again:
 ~~~
 [java-tutorials (dev)]$ git status
 On branch master
-
-## Initial commit
 
 Changes to be committed:
   (use "git rm --cached <file>..." to unstage)
@@ -112,7 +108,7 @@ Date:   Thu Jun 20 20:00:34 2019 -0800
 ~~~
 The commit is identified by a hash, which is a unique string of letters and numbers that Git uses to label the commit and which lets Git retrieve the commit’s changes. In my case, the hash appears as `879392a6bd8dd505f21876869de99d73f40299cc` but since each hash is unique, your result will differ. The hash is often referred to as a “SHA” (pronounced shah) because of the acronym for the Secure Hash Algorithm used to generate it.
 
-## More exercises
+## Exercises
 - Using the `touch` command, create empty files called `foo` and `bar` in your repository directory.
 - By using `git add foo`, add foo to the staging area. Confirm with `git status` that it worked.
 - Using `git commit -m` and an appropriate message, add foo to the repository.
@@ -120,7 +116,7 @@ The commit is identified by a hash, which is a unique string of letters and numb
 - Now run git commit without the -m option. Use your VI knowledge to add the message `“Add bar”`, save, and quit.
 - Using `git log`, confirm that the commits made in the previous exercises worked correctly.
 
-## Viewing the diff
+# Viewing the diff
 It’s often useful to be able to view the changes represented by a potential commit before making it. To see how this works, let’s add a little bit more content to `HelloRobotGirls.java`.
 
 Add the following line to HelloRobotGirls.java:
@@ -170,7 +166,7 @@ Date:   Thu Jun 20 20:00:34 2019 -0800
 
     Add HelloRobotGirls file
 ~~~
-## Even more exercises
+## Exercises
 - Use `touch` to create an empty file called `baz`. What happens if you run `git commit -am "Add baz"`?
 - Add `baz` to the staging area using `git add -A`, then commit with the message `"Add bazz"`.
 - Realizing there’s a typo in your commit message, change `bazz` to `baz` using `git commit --amend`.
@@ -178,7 +174,7 @@ Date:   Thu Jun 20 20:00:34 2019 -0800
 
 We’ve now seen all of the major elements involved in the simplest Git workflow, so in this section and the next we’ll review what we’ve done and see how everything fits together. We’ll err on the side of making more frequent commits, representing relatively modest changes. It’s an excellent foundation, and it will give you a solid base on which to build your own workflow and development practices.
 
-## Dealing with commitment issues
+# Dealing with commit issues
 One common issue when learning Git involves figuring out when to make a commit. Unfortunately, there’s no simple answer, and real-life usage varies considerably (as illustrated in the xkcd comic strip “Git Commit”).
 
 My best advice is to make a commit whenever you’ve reached a natural stopping point, or when you’ve made enough changes that you’re starting to worry about losing them. In practice, this can lead to inconsistent results, and it’s common to work for a while and make a large commit and then make a minor unrelated change with a small commit. This mismatch between commit sizes can seem a little weird, but it’s a difficult situation to avoid.
@@ -211,7 +207,6 @@ Meanwhile, the diff shows that one line has been deleted (indicated with -) and 
 ~~~
 At this point, we’re ready to commit our changes. We have used both the -a and -m options to commit all pending changes while adding a commit message, but in fact the two can be combined as -am.
 
-## Committing with `-am`
 ~~~
 [java-tutorials (dev)]$ git commit -am "Commit message"
 ~~~
