@@ -99,7 +99,7 @@ Now let’s exit from the file and not save the few changes we’ve made.
 - `:q!`
   - Exercise question: why did we add `!`?
 
-## Additional Exercises
+## Additional exercises
 vi is _extremely_ powerful as an editor, but not necessarily intuitive. The best way to get good at using vi is to practice.
 
 Let's do the following:
