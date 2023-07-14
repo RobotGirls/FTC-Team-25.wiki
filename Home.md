@@ -35,7 +35,6 @@ Also to be added: information from RNRR Software Training website
 - Tensor Flow Machine Learning
 - DeadReckon and IMU Notes
 - Control Schemes
-- BASH Stuff
 - GIT cheatsheet
 - Roster and Other RNRR Info
 - myURL
