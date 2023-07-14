@@ -9,6 +9,9 @@
 - Alternatively, watch the following video and follow the additional instructions listed below:
   - [FTC Tutorials: Android Studio Setup and Installation](https://www.youtube.com/watch?v=uTjYo9w0TaY&ab_channel=SwerveRobotics)
     - If the tutorial is moving too fast, turn on closed-captioning (CC) and use the settings to slow the speed to 0.75 or even 0.5
+
+[Android Studio Tutorial](https://github.com/ftctechnh/ftc_app/wiki/Android-Studio-Tutorial)
+[Android Studio User Guide](https://developer.android.com/studio/intro)
   
 ## How to update Android Studios
 - Open Android Studios
