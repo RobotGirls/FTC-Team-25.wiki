@@ -6,14 +6,14 @@ Git is a source code management system. Git helps software developers to work to
 
 The most common way to use Git is via a command line program called git, which lets us transform an ordinary Unix directory into a repository (or repo for short) that enables us to track changes to our project.
 
-## Git Workflow
+## Git workflow
 ![Git Flow](https://i.redd.it/nm1w0gnf2zh11.png)
 
 Other visualization resources:
 * [Git School Demos](http://git-school.github.io/visualizing-git/#upstream-changes)
 * [Working Tree Visualization](http://ndpsoftware.com/git-cheatsheet.html)
 
-# Initial Setup
+# Initial setup
 Not sure what command line is? See [Intro to Command Line Interface](https://github.com/RobotGirls/FTC-Team-25/wiki/Intro-to-Command-Line-Interface)
 Haven't set up your Git environment yet? See [Git Setup](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Setup)
 
@@ -111,7 +111,7 @@ Date:   Thu Jun 20 20:00:34 2019 -0800
 ~~~
 The commit is identified by a hash, which is a unique string of letters and numbers that Git uses to label the commit and which lets Git retrieve the commit’s changes. In my case, the hash appears as `879392a6bd8dd505f21876869de99d73f40299cc` but since each hash is unique, your result will differ. The hash is often referred to as a “SHA” (pronounced shah) because of the acronym for the Secure Hash Algorithm used to generate it.
 
-## More Exercises
+## More exercises
 - Using the `touch` command, create empty files called `foo` and `bar` in your repository directory.
 - By using `git add foo`, add foo to the staging area. Confirm with `git status` that it worked.
 - Using `git commit -m` and an appropriate message, add foo to the repository.
@@ -169,7 +169,7 @@ Date:   Thu Jun 20 20:00:34 2019 -0800
 
     Add HelloRobotGirls file
 ~~~
-## Even More Exercises
+## Even more exercises
 - Use `touch` to create an empty file called `baz`. What happens if you run `git commit -am "Add baz"`?
 - Add `baz` to the staging area using `git add -A`, then commit with the message `"Add bazz"`.
 - Realizing there’s a typo in your commit message, change `bazz` to `baz` using `git commit --amend`.
