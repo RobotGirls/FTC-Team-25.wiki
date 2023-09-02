@@ -9,13 +9,13 @@ These sites below that can help explain some basic concepts. The best way to und
 ## Introductory concepts
 - [What does a Java program look like?](https://www.w3schools.com/java/java_syntax.asp)
 - [What are variables?](https://www.w3schools.com/java/java_variables.asp)
-- [Operations](https://www.w3schools.com/java/java_operators.asp)
+- [How do I use operators in Java?](https://www.w3schools.com/java/java_operators.asp)
 - [If/Else statements](https://www.w3schools.com/java/java_conditions.asp)
 - [For loops](https://www.w3schools.com/java/java_for_loop.asp)
 
 ## Filling out a class
 - [What's in a class?](https://www.w3schools.com/java/java_classes.asp)
-- [What are methods?](https://www.w3schools.com/java/java_class_methods.asp)
+- [What are methods?](https://www.w3schools.com/java/java_class_methods.asp) 
 - [What are constructors?](https://www.w3schools.com/java/java_constructors.asp)
 
 ## Data structures
