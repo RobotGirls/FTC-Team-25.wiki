@@ -1,49 +1,36 @@
 Things to remember when working on your Git repo:
-- It’s good practice to keep the master branch clean of changes you make, and only to pull things into it from upstream. Do your new work on a branch instead!
+- Only make feature branches off of the master branch (to prevent daisy-chaining modules)
+- The master branch should be a fully functional version. Only make commits and pushes to your feature branch, use pull requests if you need to make changes to master
 
 ***
-When you want to make changes from an existing branch:
-1. Check that you're in the branch you want to branch off of
+When you want to make a new branch from master:
+1. Check that you're in the master branch
    - `git branch`
 1. Pull any changes that might have occurred since your last pull
    - `git pull`
 1. Create a new branch and switch to that branch
    - `git checkout -b <branch_name>`
+1. Ensure that your submodules are up to date
+   - `submodule init`
+   - `submodule update`
 
 ***
-When pushing changes to your branch:
-1. Check that you're in the branch you want to push changes to
+When pushing changes to your feature branch:
+1. Check that you're in your feature branch
    - `git branch`
-1. Pull any changes that might have occurred since your last pull
-   - `git pull`
 1. Check the status of your repo
    - `git status`
    - If you want to check the specific changes you made to a particular file, use `git diff <filename>`
 1. Add, commit, and push your changes
    - `git add <filename1> <filename2> ...`
    - `git commit -m “<description of changes made>”`
-   - (optional) `git tag <tag_name>`
    - `git push origin <branch_name>`
-   - (optional) `git push tags`
-1. Go to https://github.com and verify commits and tags
-
-***
-If you need a single file from someone else’s branch:
-- `git fetch`
-- `git checkout origin/master -- path/to/file`
-
-Example:
-~~~
-$ go25
-$ git fetch ash SkyStone_meet2
-$ git checkout ash/SkyStone_meet2 -- SkyStoneAutoMeet3.java
-~~~
-
-***
-If you want to branch from someone's GitHub repo:
-- `git remote add <their_username> https://github.com/<their_username>/<repo_name>.git`
-- `git fetch <their_username>`
-- `git checkout -b <my_branch_name> <their_username>/<their_branch_name>`
+1. Update submodules to the latest version
+   - `submodule update`
+1. Pull any changes that might have occurred since your last pull
+   - `git pull -ff master`
+   - Resolve merge conflicts, if any
+1. Go to https://github.com and verify commits
 
 ***
 If you already trashed a file before using `git remove`:
@@ -67,7 +54,6 @@ To revert uncommited changes:
 | `git status` | Show the status of the repository | `$ git status` |
 | `git branch -a` | Get a list of all available branches | `$ git branch -a` |
 | `git checkout <branch name>` | Checkout a branch | `$ git checkout master` |
-| `git fetch` | Copy changes into your local Git repo | `$ git status` |
 | `git pull` | Copy changes from a remote repository into your working directory | `$ git status` |
 | `git add <name>` | Add given file or directory to staging area | `$ git add foo` |
 | `git add -A` | Add all files or directories to staging area | `$ git add -A` |
