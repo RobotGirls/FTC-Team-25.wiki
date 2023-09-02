@@ -28,8 +28,6 @@ To be added: information from java-rnrr Wiki
 - FTC Machine Learning Toolchain Notes
 - Getting Started with Tensor Flow
 - Rev Control Hub
-- RNRR Software Training
-- RNRR Software Training: VI Editor Training
 - RNRR Software Training: zAdvancedLesson1
 - Switch Statements, Gamepad Task, Servos
 - Vuforia Practice
