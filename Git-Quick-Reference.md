@@ -1,16 +1,20 @@
 Things to remember when working on your Git repo:
-- Only make feature branches off of the master branch (to prevent daisy-chaining modules)
-- The master branch should be a fully functional version. Only make commits and pushes to your feature branch, use pull requests if you need to make changes to master
+- Only make feature branches off of the master branch
+- Push your code to your feature branch after every class! It's ok if your feature branch doesn't fully work. That way, if you're absent, other girls can pick up where you left off
+- The master branch should be a fully working version. Use pull requests if you need to make changes to master
 
 ***
-When you want to make a new branch from master:
-1. Check that you're in the master branch
-   - `git branch`
+When you want to make new changes (add a feature, fix a bug, etc)
+1. Go to Github.com and create a new Git Issue
+   - Assign it to whoever is making the change
+   - Add a description of what change(s) you want to make, how you'll make it
+1. Open a terminal, navigate to the appropriate team directory. Make sure you're in the master branch
+   - `git checkout master`
 1. Pull any changes that might have occurred since your last pull
    - `git pull`
 1. Create a new branch and switch to that branch
    - `git checkout -b <branch_name>`
-1. Ensure that your submodules are up to date
+1. Initialize and update your submodules (terkel)
    - `submodule init`
    - `submodule update`
 
@@ -23,14 +27,13 @@ When pushing changes to your feature branch:
    - If you want to check the specific changes you made to a particular file, use `git diff <filename>`
 1. Add, commit, and push your changes
    - `git add <filename1> <filename2> ...`
-   - `git commit -m “<description of changes made>”`
+   - `git commit -m “<issue name> - <description of changes made>”`
    - `git push origin <branch_name>`
 1. Update submodules to the latest version
    - `submodule update`
 1. Pull any changes that might have occurred since your last pull
    - `git pull -ff master`
    - Resolve merge conflicts, if any
-1. Go to https://github.com and verify commits
 
 ***
 If you already trashed a file before using `git remove`:
