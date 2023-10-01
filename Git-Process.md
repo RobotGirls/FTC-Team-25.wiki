@@ -108,9 +108,9 @@ When your new feature is working, you are ready to merge it back into the main b
     1. Click on the green "New Pull Request" button on the right side of the page.
     1. Under "Compare Changes," there are two drop down menus. For the first, select "base: master." For the second, select "compare: <your branch name>"
     1. Click on the green "Create Pull Request" button on the right side of the page.
-    1. Give the pull request a name that includes "Issue <issue number from Github>"
+    1. Give the pull request a name that includes "Issue \<issue number from Github\>"
     1. In the description of the pull request, leave a comment stating what you've changed. This could be as simple as copying the description from the issue if that is all you did to as descriptive as you would like to be. 
-        1. As part of the description, include "Implements issue #<issue number from Github>". When the pull request is merged, it will automatically close the issue.
+        1. As part of the description, include "Implements issue #\<issue number from Github\>". When the pull request is merged, it will automatically close the issue.
     1. There is probably a save button that needs to be clicked somewhere in here.
     1. An email will be generated to the mentors asking them to review your pull request. This is to make sure code isn't merged in that shouldn't be.
     1. A mentor might request some changes to your code. For example, a mentor might request you add some comments to your code, or remove some code that is commented out. Make the changes that are requested (or discuss with the mentor why you think they aren't needed), and commit/push the changes like you always do.
