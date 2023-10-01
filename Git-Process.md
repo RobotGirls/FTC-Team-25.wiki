@@ -34,8 +34,7 @@ At the end of each meeting, you should push the latest version of your code. Thi
     1. Add the files you have worked on with `git add <file>`
         1. Repeat this step for as many files as you have changed
     1. Write a commit message that tells us what you changed in these files. Good commit messages are short and specific. For example: "Created wrapper class for HuskyLens Camera" or "Updated ColorSensorTask to include a getColors function"
-        1. `git commit -m "#<Issue Number> <Commit message inside the quotes>"`
-        1. Get the issue number from the repo's "Issues" page. Adding the number with the `#` in front automatically adds the commit to the history of the issue.
+        1. `git commit -m "<Commit message inside the quotes>"`
     1. Push your changes with `git push`
 1. Check out the correct branch for your team code.
     1. Depending on the team, type `go25` or `go5218`
