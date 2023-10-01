@@ -106,7 +106,7 @@ When your new feature is working, you are ready to merge it back into the main b
 1. Open a Pull Request on GitHub.
     1. In your web browser, navigate to the correct repo, and click on "Pull Requests" at the top of the page.
     1. Click on the green "New Pull Request" button on the right side of the page.
-    1. Under "Compare Changes," there are two drop down menus. For the first, select "base: master." For the second, select "compare: <your branch name>"
+    1. Under "Compare Changes," there are two drop down menus. For the first, select "base: master." For the second, select "compare: \<your branch name\>"
     1. Click on the green "Create Pull Request" button on the right side of the page.
     1. Give the pull request a name that includes "Issue \<issue number from Github\>"
     1. In the description of the pull request, leave a comment stating what you've changed. This could be as simple as copying the description from the issue if that is all you did to as descriptive as you would like to be. 
