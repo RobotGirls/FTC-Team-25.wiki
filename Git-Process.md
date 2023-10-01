@@ -45,20 +45,20 @@ At the end of each meeting, you should push the latest version of your code. Thi
     1. Add the files you have worked on with `git add <file>`
         1. Repeat this step for as many files as you have changed
     1. Write a commit message that tells us what you changed in these files. Good commit messages are short and specific. For example: "Updated autonomous path so the robot now turns right instead of left" or "Changed the power on the lift motor to prevent string snapping"
-        1. `git commit -m "#<Issue Number> <Commit message inside the quotes>"`
-        1. Get the issue number from the repo's "Issues" page. Adding the number with the `#` in front automatically adds the commit to the history of the issue.
+        1. `git commit -m "<Commit message inside the quotes>"`
     1. Push your changes with `git push`
 1. You have now pushed your code and are done for the meeting!
 
 # Starting a New Branch
 
-When you want to start on a new feature for your code, there are several extra steps.
+When you want to start on a new feature for your code, there are several steps.
 
 1. Open a GitHub Issue in the appropriate repository where you will be making the changes.
     1. This could be in your team code repository (FTC-Team-25 and FTC-Team-5218, respectively) if you are updating a Teleop or Autonomous, or in Terkel if you are updating how a class works/making a new class.
     1. In your web browser, navigate to the correct repo, and click on "Issues" at the top of the page.
     1. Click on the green "New Issue" button on the right side of the page.
     1. Give your issue a descriptive title. Some examples include "Implement Autonomous path for position 1" or "Add drone-launching servo control code"
+        1. NOTE: Issues are meant to be features that are being implemented. They are NOT supposed to be things like "Software for LM0" or anything that does not describe what work is being done in the code.
     1. Give your issue some more information in the "Leave a comment" box. This can include what you're thinking for what the autonomous path does or what kind of servo you are using.
     1. Click on the green "Submit new issue" button at the bottom.
     1. On the right side of the screen, there is a field called "Assignees," and a little gear icon next to it. If you're going to start work on this soon, assign yourself.
@@ -110,8 +110,10 @@ When your new feature is working, you are ready to merge it back into the main b
     1. Under "Compare Changes," there are two drop down menus. For the first, select "base: master." For the second, select "compare: <your branch name>"
     1. Click on the green "Create Pull Request" button on the right side of the page.
     1. Give the pull request a name that includes "Issue <issue number from Github>"
-    1. In the description of the pull request, leave a comment stating what you've changed. This could be as simple as copying the description from the issue if that is all you did to as descriptive as you would like to be.
+    1. In the description of the pull request, leave a comment stating what you've changed. This could be as simple as copying the description from the issue if that is all you did to as descriptive as you would like to be. 
+        1. As part of the description, include "Implements issue #<issue number from Github>". When the pull request is merged, it will automatically close the issue.
+    1. There is probably a save button that needs to be clicked somewhere in here.
     1. An email will be generated to the mentors asking them to review your pull request. This is to make sure code isn't merged in that shouldn't be.
     1. A mentor might request some changes to your code. For example, a mentor might request you add some comments to your code, or remove some code that is commented out. Make the changes that are requested (or discuss with the mentor why you think they aren't needed), and commit/push the changes like you always do.
     1. Once a mentor approves the pull request, they can merge your feature branch with the master branch. At this point, everyone on your team should perform a `git pull` on their local master branch, including you.
-1. Once the pull request is merged, your code is now live on the master branch! You can close your Issue on the GitHub website and start working on your next feature.
+1. Once the pull request is merged, your code is now live on the master branch! You can start working on your next feature!
