@@ -12,6 +12,7 @@ Getting Started
 General Resources
 - [Unix Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Unix-Quick-Reference)
 - [Git Process](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Process)
+- [Git Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Git-Quick-Reference)
 - [Vi Quick Reference](https://github.com/RobotGirls/FTC-Team-25/wiki/Vi-Quick-Reference)
 - Java Doc
 
