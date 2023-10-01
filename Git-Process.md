@@ -88,7 +88,7 @@ When your new feature is working, you are ready to merge it back into the main b
 1. Check out your working branch with `git checkout <branch name>`
 1. Perform the merge of the master branch into your branch.
     1. `git merge master`
-    1. If there are no merge conflicts, a Vi editor should open and show a commit message stating that a merge occurred. Type `:wq` to save the commit message. Push your changes with `git push` and skip the rest of the steps in this section.
+    1. If there are no merge conflicts, a Vi editor should open and show a commit message stating that a merge occurred. Type `:wq` to save the commit message. Push your changes with `git push` and skip ahead to "Test your merged code".
     1. If there are merge conflicts, there will be a terminal message telling you that. Perform a `git status` to get a list of "Both changed" files.
     1. For each file on the "Both changed" list:
         1. Open the file in Android Studio
