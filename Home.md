@@ -20,6 +20,7 @@ FTC Links
 - [Robot Building Resources](https://www.firstinspires.org/node/5181)
 - [Programming Resources](https://www.firstinspires.org/resource-library/ftc/technology-information-and-resources)
 - [FTC Software Development Kit (SDK)](http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html)
+- [Overview of FTC Vision Portal](https://drive.google.com/file/d/1zNvQFbPTjVhiR_ELIy-wWDKuX9y1oVNF/view)
 
 To be added: information from java-rnrr Wiki
 - Four Wheel Auto Dead Reckon Path
