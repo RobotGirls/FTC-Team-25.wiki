@@ -5,3 +5,9 @@
 * Segment ~ movement
 * FourWheelDirectDriveTrain ~ SampleTankDrive
 * task & path method ~ followTrajectory. (joey says followTrajectory is what will be in timeslice).
+minimum to make an opmode
+DriveConstants file
+Drivetrain file that roadrunner understands
+opmode that builds a trajectory and follows it.
+* RR SDK goes from 0.5.6 to 1.0-beta. 
+
