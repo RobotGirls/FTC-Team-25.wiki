@@ -1,3 +1,7 @@
+[Road Runner Presentation created by LIndsay/Joey](https://docs.google.com/presentation/d/1ar9esKeZ3zk75SZs394Cl14UuSG3b6BPVDt_IoHGNZ4/edit#slide=id.g2414f5e69ba_0_6)
+
+
+
 * RoadRunner
 * Poses - orientation and locaiton on field x,y and yaw of robot. from the field's perspective . can set 0.0 to be center of field or where robot starts off. field is x,y grid
 * trajectory - will start at some pose x1,y1,yaw1 and end up at x2,y2,yaw2. and say how to get there. straight line, serpentine ('s'), 
