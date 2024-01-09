@@ -1,4 +1,6 @@
-[Road Runner Presentation created by LIndsay/Joey](https://docs.google.com/presentation/d/1ar9esKeZ3zk75SZs394Cl14UuSG3b6BPVDt_IoHGNZ4/edit#slide=id.g2414f5e69ba_0_6)
+# References
+* [Road Runner Presentation created by Lindsay/Joey](https://docs.google.com/presentation/d/1ar9esKeZ3zk75SZs394Cl14UuSG3b6BPVDt_IoHGNZ4/edit#slide=id.g2414f5e69ba_0_6)
+* [RoadRunner Quickstart Repo master branch code (RR version 1.x)](https://github.com/acmerobotics/road-runner-quickstart/tree/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode)
 
 
 
