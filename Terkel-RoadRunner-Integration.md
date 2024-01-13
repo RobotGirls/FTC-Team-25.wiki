@@ -5,7 +5,10 @@
 * [Road Runner Tuning Guide](https://acme-robotics.gitbook.io/road-runner/quickstart/tuning)
 * [RoadRunner Documentation](https://rr.brott.dev/docs/v1-0/installation/)
 
-
+# How to Get to the RoadRunner Calibration Tests
+* Go to the FtcRobotController repo (cd ~/Desktop/FIRST/FtcRobotController)
+* git checkout master-25-rr-update
+* If you want to make changes, make sure that you check out on your own branch!!
 
 
 # RoadRunner Notes
