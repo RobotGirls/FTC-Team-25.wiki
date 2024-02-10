@@ -4,7 +4,7 @@ Java is a high-level, class-based, object-oriented programming language.
 - High-level programming languages abstract details of the computer. These languages take more memory and are less efficient, but they make it easier for humans to understand and debug
 
 # Visual Studio Code
-VS Code is a source code editor that can be used with many programming languages, we'll walk you through how to download it and use it for practice so you can get familiar with how to write, compile, and run code on your own
+VS Code is a source code editor that can be used with many programming languages, we'll use it for practice so you can get familiar with how to write, compile, and run code on your own
 
 ## Install VS Code
 [Download VS Code](https://code.visualstudio.com/)
@@ -16,6 +16,9 @@ These sites below that can help explain some basic concepts. The best way to und
 - [What does a Java program look like?](https://www.w3schools.com/java/java_syntax.asp)
 - [What are variables?](https://www.w3schools.com/java/java_variables.asp)
 - [How do I use operators in Java?](https://www.w3schools.com/java/java_operators.asp)
+
+## Types and logic loops
+- [Data types](https://www.w3schools.com/java/java_data_types.asp)
 - [If/Else statements](https://www.w3schools.com/java/java_conditions.asp)
 - [For loops](https://www.w3schools.com/java/java_for_loop.asp)
 
