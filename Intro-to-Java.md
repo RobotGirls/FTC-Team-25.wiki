@@ -17,10 +17,21 @@ These sites below that can help explain some basic concepts. The best way to und
 - [What are variables?](https://www.w3schools.com/java/java_variables.asp)
 - [How do I use operators in Java?](https://www.w3schools.com/java/java_operators.asp)
 
+More practice:
+- Write a program that prints your age in days
+  - Start with a variable for your age in years
+  - Use operators to calculate how many days your age in years is
+  - Display the result in system output
+
 ## Types and logic loops
 - [Data types](https://www.w3schools.com/java/java_data_types.asp)
 - [If/Else statements](https://www.w3schools.com/java/java_conditions.asp)
 - [For loops](https://www.w3schools.com/java/java_for_loop.asp)
+
+More practice:
+- Write a program that prints your name 5 times
+- Write a program that prints only the numbers between 1-50 that are divisible by 7
+- Write a program that prints all numbers between 1-50. If that number is a multiple of 4, also print the word "Fizz". If that number is a multiple of 9, print the word "Buzz". If that number is a multiple of 4 and 9, print the word "FizzBuzz"
 
 ## Filling out a class
 - [What's in a class?](https://www.w3schools.com/java/java_classes.asp)
