@@ -22,6 +22,7 @@ More practice:
   - Start with a variable for your age in years
   - Use operators to calculate how many days your age in years is
   - Display the result in system output
+- Write a program that 
 
 ## Types and logic loops
 - [Data types](https://www.w3schools.com/java/java_data_types.asp)
