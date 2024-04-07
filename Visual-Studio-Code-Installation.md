@@ -11,7 +11,15 @@
 * In terminal window type "java --version" and/or "java -version"
     * If it indicates 'java' is not recognized as an internal or externa command, then
       * [Documentation for Visual Studios](https://code.visualstudio.com/docs)
-      * Click on the JAVA link on the left side of the Documentation for Visual Studios web page, which will expand to a list of options and select the "Getting Started" option
-      * 
+      * Click on the JAVA link on the left side of the Documentation for Visual Studios web page, which will expand to a list of options and select the "Getting Started" option. OR go directly to [Getting Started with Java in VS Code](https://code.visualstudio.com/docs/java/java-tutorial)
+      * Go to the "Setting up VS Code for Java Development"
+      * Click on the link associated with your OS
+        * "Install the Coding Pack for Java - Windows"
+        * "Install the Coding Pack for Java - macOS"
+      * Once it has completed the download, then click on the install and accept the License Agreement
+        * The coding pack includes the jdk (Java Development Kit), the visual studio code, and the Java extension for visual studio code.
+
+       
+
 
 
