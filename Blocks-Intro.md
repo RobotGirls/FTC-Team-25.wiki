@@ -1,4 +1,4 @@
-<span style="color:red;">Under Construction!!!</span>
+# Under Construction!!!
 # Blocks Introduction
 Blocks Programming Tool - A user friendly, graphical tool for programming a competition robot. The Blocks Programming tool is the fastest and easiest way to get started with programming. Block-based coding means that instead of typing a coding language, you drag and drop jigsaw-like pieces together to build things using tools like Scratch, Thunkable, or the FTC Blocks
 
