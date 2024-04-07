@@ -9,6 +9,7 @@ Blocks Programming Tool - A user friendly, graphical tool for programming a comp
 * Assignment 1: 
   * [Blocks: Connecting to the Program & Manage Server](https://ftc-docs.firstinspires.org/en/latest/programming_resources/blocks/connecting/connecting.html)
   * Read [Blocks Programming Tutorial](https://ftc-docs.firstinspires.org/en/latest/programming_resources/blocks/Blocks-Tutorial.html)
+  * Write Blocks code to move motors or servos using gamepad and produce telemetry on the Driver's Station display
   * Supplemental Materials
     * 
     * [Blocks Programming Guide](https://ftc-docs.firstinspires.org/programming_resources/index.html)
