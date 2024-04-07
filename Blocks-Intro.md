@@ -12,3 +12,4 @@ Blocks Programming Tool - A user friendly, graphical tool for programming a comp
     * [Javabots/RNRR Summer Camp 2023 Presentation](https://docs.google.com/presentation/d/1JRYuxAZdCFO6BfH-sWpUiI9uqteIuKAofq3XGm1MeWA/edit#slide=id.g1454e0e1160_6_53)
     * [Blocks Programming Guide](https://ftc-docs.firstinspires.org/programming_resources/index.html)
     * [Blocks Video Tutorials](https://www.youtube.com/playlist?list=PLEuGrYl8iBm4A4yrRcatGcK7q0od0LYov)
+    * [Intro to Blocks Programming (St. Louis FTC Kickoff)](https://www.parkwayschools.net/cms/lib/MO01931486/Centricity/Domain/1717/Introduction%20to%20Blocks%20Programming.pdf)
