@@ -1,4 +1,13 @@
 # Blocks Introduction
-* Assignment 1: Read [Blocks Programming Tutorial](https://ftc-docs.firstinspires.org/en/latest/programming_resources/blocks/Blocks-Tutorial.html)
+Blocks Programming Tool - A user friendly, graphical tool for programming a competition robot. The Blocks Programming tool is the fastest and easiest way to get started with programming. Block-based coding means that instead of typing a coding language, you drag and drop jigsaw-like pieces together to build things using tools like Scratch, Thunkable, or the FTC Blocks
+* [Blocks Programming Guide](https://ftc-docs.firstinspires.org/programming_resources/index.html)
+* [Blocks Video Tutorials](https://www.youtube.com/playlist?list=PLEuGrYl8iBm4A4yrRcatGcK7q0od0LYov)
+* Assignment 1: 
+  * [Blocks: Connecting to the Program & Manage Server](https://ftc-docs.firstinspires.org/en/latest/programming_resources/blocks/connecting/connecting.html)
+  * Read [Blocks Programming Tutorial](https://ftc-docs.firstinspires.org/en/latest/programming_resources/blocks/Blocks-Tutorial.html)
   * Supplemental Materials
     * [Javabots/RNRR Summer Camp 2023 Presentation](https://docs.google.com/presentation/d/1JRYuxAZdCFO6BfH-sWpUiI9uqteIuKAofq3XGm1MeWA/edit#slide=id.g1454e0e1160_6_53)
+
+
+[Blocks Programming Guide](https://ftc-docs.firstinspires.org/programming_resources/index.html)
+[Blocks Video Tutorials](https://www.youtube.com/playlist?list=PLEuGrYl8iBm4A4yrRcatGcK7q0od0LYov)
