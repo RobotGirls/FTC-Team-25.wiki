@@ -24,7 +24,7 @@ FTC Links
    - [Overview of FTC Vision Portal Video](https://drive.google.com/file/d/1jQ8c4wrHxJ1e4uAT7lBVoXrNyMl5tC4B/view)
 
 Software Training
-- 
+- [Blocks Introduction](https://github.com/RobotGirls/FTC-Team-25/wiki/Blocks-Intro)
 
 
 
