@@ -22,18 +22,22 @@
 * Bring up VS Code
 
 # Start VS Code Development
+* Click on "Explorer" on the left panel which looks like two overlapping rectangles where the top rectangle has a folded edge
+  * Then click on the "Open Folder" blue button and navigate to ~/Desktop/FIRST
+  * Make a new folder in ~/Desktop/FIRST/java_vscode_files and put your new file in this folder
 * Create a new file
   * On the "Welcome" tab, select "New File..."
   * OR File->New File...
 * Remember, the filename has to be suffixed with ".java". (e.g., Hello.java)
 * The following window pops up ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/0b132746-f355-4761-bbe4-55e5c640f82e)
-* Make a new folder in Desktop/FIRST/java_vscode_files and put your new file in this folder
+
   * If you get this message "'boolean org.eclipse.jdt.internal.core.SourceMethod.isMainMethodCandidate()'", install a new version of the java debugger
     * Click on the Extensions on the left panel which is an icon that looks like a few boxes (above the icon that looks like a flask)
       * ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/4f99bed8-c0c5-409f-98a7-32b91b515710)
     * Then click on the "Reload Required" blue button
       * ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/8d80871d-42f0-4801-a54b-e15ab4fb2017)
 * Now hit the "Play" icon (looks like a triangle) on the upper right hand corner and it should compile and run your program
+
 
 
 
