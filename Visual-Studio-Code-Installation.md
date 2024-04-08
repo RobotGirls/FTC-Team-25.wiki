@@ -13,9 +13,6 @@
       * [Documentation for Visual Studios](https://code.visualstudio.com/docs)
       * Click on the JAVA link on the left side of the Documentation for Visual Studios web page, which will expand to a list of options and select the "Getting Started" option. OR go directly to [Getting Started with Java in VS Code](https://code.visualstudio.com/docs/java/java-tutorial)
       * Go to the "Setting up VS Code for Java Development"
-      * Click on the link associated with your OS
-        * "Install the Coding Pack for Java - Windows"
-        * "Install the Coding Pack for Java - macOS"
       * Once it has completed the download, then click on the install and accept the License Agreement
         * The coding pack includes the jdk (Java Development Kit), the visual studio code, and the Java extension for visual studio code.
         * Go to the terminal window and try 'java --version' again to make sure that java is found
@@ -36,6 +33,11 @@
 
   * If you get this message "'boolean org.eclipse.jdt.internal.core.SourceMethod.isMainMethodCandidate()'", install a new version of the java debugger
     * Reference: [Change your Java Versions in VS Code](https://www.google.com/search?q=vs+code+1.80.1+uses+what+version+of+java&rlz=1C5MACD_enUS1059US1061&oq=vs+code+1.80.1+uses+what+version+of+java&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRigATIHCAUQIRigATIHCAYQIRiPAtIBCTE3NzU5ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8#kpvalbx=_ZYUTZsjTGK2jkPIP3OKp0AY_37)
+      * Bring up "Configure Java Runtime"
+      * Bring up the command prompt
+        * ctrl-shift-P for windows
+        * cmd-shift-P for mac
+      * Scroll down and hit the blue Download button.
     * To update the Java Version, which causes the above issue, you can follow the video above or more simply follow the directions below:
       * Click on the Extensions on the left panel which is an icon that looks like a few boxes (above the icon that looks like a flask)
         * ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/4f99bed8-c0c5-409f-98a7-32b91b515710)
@@ -44,18 +46,17 @@
 
 # Configure Java Runtime
 * Reference [Java in Visual Studio Code (Getting Started)](https://www.youtube.com/watch?v=PhU4ix2dO98)
-* Bring up "Configure Java Runtime"
+* Bring up "Java Getting Started"
   * Bring up the command prompt
     * ctrl-shift-P for windows
     * cmd-shift-P for mac
-  * In the command prompt type: "Java: Java Configure Runtime"
-  * Then click on "Configure Java Runtime" tab (for some reason, mine did not populate)
+  * In the command prompt type: "Java: Java Getting Started"
+  * Then click on "Java Getting Started" tab 
   * Run->Add Configuration, which shows the following: ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/2f62d56c-ae72-4e57-8e56-a96470d43fa0)
   * Once you've added a configuration, it should show up in your Explorer panel as "launch.json"
   * In the future, to view it, click on launch.json or Run->Open Configuration
-  * 
+  
 
-* 
 
 
 * Now hit the "Play" icon (looks like a triangle) on the upper right hand corner and it should compile and run your program
