@@ -18,6 +18,8 @@
         * "Install the Coding Pack for Java - macOS"
       * Once it has completed the download, then click on the install and accept the License Agreement
         * The coding pack includes the jdk (Java Development Kit), the visual studio code, and the Java extension for visual studio code.
+        * Go to the terminal window and try 'java --version' again to make sure that java is found
+* Bring up VS Code
 
        
 
