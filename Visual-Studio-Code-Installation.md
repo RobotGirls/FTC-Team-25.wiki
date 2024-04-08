@@ -22,13 +22,14 @@
 * Bring up VS Code
 
 # Start VS Code Development
+* Reference: https://code.visualstudio.com/docs/java/java-tutorial
 * Click on "Explorer" on the left panel which looks like two overlapping rectangles where the top rectangle has a folded edge
   * Then click on the "Open Folder" blue button and navigate to ~/Desktop/FIRST
   * Make a new folder in ~/Desktop/FIRST/java_vscode_files and put your new file in this folder
 * Create a new file
   * On the "Welcome" tab, select "New File..."
   * OR File->New File...
-* Remember, the filename has to be suffixed with ".java". (e.g., Hello.java)
+* Remember, the filename has to be suffixed with ".java". (e.g., Hello.java) and has to be the same name as your class!!!
 * The following window pops up ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/0b132746-f355-4761-bbe4-55e5c640f82e)
 
   * If you get this message "'boolean org.eclipse.jdt.internal.core.SourceMethod.isMainMethodCandidate()'", install a new version of the java debugger
