@@ -30,13 +30,16 @@
   * On the "Welcome" tab, select "New File..."
   * OR File->New File...
 * Remember, the filename has to be suffixed with ".java". (e.g., Hello.java) and has to be the same name as your class!!!
+  * [java naming conventions](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html)
 * The following window pops up ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/0b132746-f355-4761-bbe4-55e5c640f82e)
 
   * If you get this message "'boolean org.eclipse.jdt.internal.core.SourceMethod.isMainMethodCandidate()'", install a new version of the java debugger
-    * Click on the Extensions on the left panel which is an icon that looks like a few boxes (above the icon that looks like a flask)
-      * ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/4f99bed8-c0c5-409f-98a7-32b91b515710)
-    * Then click on the "Reload Required" blue button
-      * ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/8d80871d-42f0-4801-a54b-e15ab4fb2017)
+    * Reference: [Change your Java Versions in VS Code](https://www.google.com/search?q=vs+code+1.80.1+uses+what+version+of+java&rlz=1C5MACD_enUS1059US1061&oq=vs+code+1.80.1+uses+what+version+of+java&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRigATIHCAUQIRigATIHCAYQIRiPAtIBCTE3NzU5ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8#kpvalbx=_ZYUTZsjTGK2jkPIP3OKp0AY_37)
+    * To update the Java Version, which causes the above issue, you can follow the video above or more simply follow the directions below:
+      * Click on the Extensions on the left panel which is an icon that looks like a few boxes (above the icon that looks like a flask)
+        * ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/4f99bed8-c0c5-409f-98a7-32b91b515710)
+      * Then click on the "Reload Required" blue button
+        * ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/8d80871d-42f0-4801-a54b-e15ab4fb2017)
 * Now hit the "Play" icon (looks like a triangle) on the upper right hand corner and it should compile and run your program
 
 
