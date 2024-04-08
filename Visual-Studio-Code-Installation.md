@@ -31,7 +31,7 @@
   * If you get this message "'boolean org.eclipse.jdt.internal.core.SourceMethod.isMainMethodCandidate()'", install a new version of the java debugger
     * Click on the Extensions on the left panel which is an icon that looks like a few boxes (above the icon that looks like a flask)
       * ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/4f99bed8-c0c5-409f-98a7-32b91b515710)
-    * Then click on the down-arrow next to the "Uninstall" button and select "install another version"
+    * Then click on the "Reload Needed" blue button
       * ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/8d80871d-42f0-4801-a54b-e15ab4fb2017)
 
 
