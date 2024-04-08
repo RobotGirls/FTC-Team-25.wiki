@@ -23,6 +23,7 @@
 
 # Start VS Code Development
 * Reference: https://code.visualstudio.com/docs/java/java-tutorial
+* Reference: [Java in VS Code (Getting Started)](https://www.youtube.com/watch?v=PhU4ix2dO98)
 * Click on "Explorer" on the left panel which looks like two overlapping rectangles where the top rectangle has a folded edge
   * Then click on the "Open Folder" blue button and navigate to ~/Desktop/FIRST
   * Make a new folder in ~/Desktop/FIRST/java_vscode_files and put your new file in this folder
@@ -40,6 +41,23 @@
         * ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/4f99bed8-c0c5-409f-98a7-32b91b515710)
       * Then click on the "Reload Required" blue button
         * ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/8d80871d-42f0-4801-a54b-e15ab4fb2017)
+
+# Configure Java Runtime
+* Reference [Java in Visual Studio Code (Getting Started)](https://www.youtube.com/watch?v=PhU4ix2dO98)
+* Bring up "Configure Java Runtime"
+  * Bring up the command prompt
+    * ctrl-shift-P for windows
+    * cmd-shift-P for mac
+  * In the command prompt type: "Java: Java Configure Runtime"
+  * Then click on "Configure Java Runtime" tab (for some reason, mine did not populate)
+  * Run->Add Configuration, which shows the following: ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/2f62d56c-ae72-4e57-8e56-a96470d43fa0)
+  * Once you've added a configuration, it should show up in your Explorer panel as "launch.json"
+  * In the future, to view it, click on launch.json or Run->Open Configuration
+  * 
+
+* 
+
+
 * Now hit the "Play" icon (looks like a triangle) on the upper right hand corner and it should compile and run your program
 
 
