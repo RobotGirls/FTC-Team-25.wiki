@@ -25,6 +25,7 @@ FTC Links
 
 Software Training
 - [Blocks Introduction](https://github.com/RobotGirls/FTC-Team-25/wiki/Blocks-Intro)
+- [Visual Studio setup](https://github.com/RobotGirls/FTC-Team-25/wiki/Visual-Studio)
 
 
 
