@@ -17,7 +17,6 @@
 # Perform Tuning for your Robot per the [Road Runner Tuning Guide](https://rr.brott.dev/docs/v1-0/tuning/)
 * Read the directions in the [Road Runner Tuning Guide](https://rr.brott.dev/docs/v1-0/tuning/)
 ## Set the logo and USB direction of your IMU using the instructions on the [](https://ftc-docs.firstinspires.org/en/latest/programming_resources/imu/imu.html?highlight=imu#physical-hub-mounting).
-* IMPORTANT: the FTC SDK that was copied over to RobotGirls on 9/21/2024 is Version 10.1 (20240919-122750)
 * According to the [FTC Universal IMU documentation](https://ftc-docs.firstinspires.org/en/latest/programming_resources/imu/imu.html) 
   * In September 2022, REV Robotics began shipping [Control Hubs](https://www.revrobotics.com/rev-31-1595/) with a different internal Inertial Measurement Unit (IMU). The new IMU chip is designated [BHI260AP](https://www.bosch-sensortec.com/products/smart-sensor-systems/bhi260ap/), replacing the existing Hub’s IMU chip [BNO055](https://www.bosch-sensortec.com/products/smart-sensors/bno055/)
   * The [Software SDK](https://github.com/FIRST-Tech-Challenge/FtcRobotController/releases) version 8.1 introduced a universal interface that supports both the BHI260AP and BNO055 IMU. This basic tutorial introduces some new features:
@@ -25,5 +24,7 @@
     * universal classes and methods supporting both IMU types
     * three ways to specify Hub mounting orientation on the robot
   * Teams wanting to use the newer IMU are required to:
-    * use SDK 8.1 or newer
+    * use SDK 8.1 or newer 
+      * IMPORTANT: the FTC SDK that was copied over to RobotGirls on 9/21/2024 is Version 10.1 (20240919-122750)
     * update the Control Hub OS to 1.1.3 or newer.
+      * instructions on how to determine the Control Hub version can be found at [FTC Universal IMU Interface Documentation](https://ftc-docs.firstinspires.org/en/latest/programming_resources/imu/imu.html)
