@@ -1,5 +1,6 @@
 # [Adding a new ssh key to your github account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 * [Generating a new SSH key and adding it to the ssh-agent](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+* [How to migrate from HTTPS to SSH github](https://stackoverflow.com/questions/57230972/how-to-migrate-from-https-to-ssh-github)
 
 # [How to Copy Road Runner v1.0 into 5218-FtcRobotController or 25-FtcRobotController](https://rr.brott.dev/docs/v1-0/installation/)
 * At the beginning of a new season, fork the [FTC's SDK FtcRobotController Repo](https://github.com/FIRST-Tech-Challenge/FtcRobotController) into RobotGirls' 5218-FtcRobotController and 25-FtcRobotController 
