@@ -11,6 +11,10 @@
         * Be cautious with git reset --hard as it completely rewrites history.
         * If you have already pushed the merge, you'll need to use git revert to undo the merge.
 
+
+# How to Compare a Local Git Branch with its Remote Branch 
+* Reference: [How to Compare a Local Git Branch with its Remote Branch](https://www.geeksforgeeks.org/how-to-compare-a-local-git-branch-with-its-remote-branch/)
+
 # Get out of Detached Head State
 * Reference: [Recovering from the GIT Detached HEAD state](https://circleci.com/blog/git-detached-head-state/#:~:text=It%20just%20means%20you%20are,result%2C%20your%20HEAD%20is%20detached.)
 * In Git, the detached HEAD state occurs when the HEAD does not point to a branch, but instead points to a specific commit or the remote repository.
