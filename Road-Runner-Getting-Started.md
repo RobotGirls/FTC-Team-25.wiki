@@ -1,0 +1,21 @@
+# Assume we have already integrated RoadRunner into team-number-FtcRobotController
+* [Useful Mentor Info (includes integrating RoadRunner into team-number-FtcRobotController](https://github.com/RobotGirls/FTC-Team-25/wiki/Useful-Mentor-Info)
+
+# Update Orientation of Control Hub on Robot
+* [Specify the physical orientation of the Hub on the robot](https://ftc-docs.firstinspires.org/en/latest/programming_resources/imu/imu.html?highlight=imu#physical-hub-mounting)
+* If we are are using a mecanum drive train, we can update the control hub physical orientation on the hub in the following file:  ~/Desktop/FIRST/25-FtcRobotController/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/MecanumDrive.java
+  * In MecanumDrive.java, search for TODO and change the following UsbFacingDirection to BACKWARD if the usb ports are facing the back of the Robot
+    * public RevHubOrientationOnRobot.UsbFacingDirection usbFacingDirection =
+                RevHubOrientationOnRobot.UsbFacingDirection.FORWARD;
+
+# Next connect the robot to the driver station
+* Make sure you configure the phone to specify the wheels (frontRight, backRight, fromtLeft, backLeft) and the imu which is on the 
+  * MecanumDrive: The class assumes your four wheel motors are named "leftFront", "leftBack", "rightBack", and "rightFront" and your IMU is named "imu".
+    * Reference: [RoadRunner V1 Tuning](https://rr.brott.dev/docs/v1-0/tuning)
+    * Robot configuration of the IMU is automatic, and shouldn’t need changes. But here’s how to confirm or rename your configured IMU.
+      * Reference: [Configure Imu](https://ftc-docs.firstinspires.org/en/latest/programming_resources/imu/imu.html?highlight=imu#physical-hub-mounting)
+      * In a connected DS app, touch the 3-dots icon at top right, then touch Configure Robot. For any new or existing Configuration, touch Control Hub Portal, then select the Hub with the IMU you want to use. Typically this will be the Control Hub
+        * The internal IMU is (always) connected at I2C Bus 0, Port 0
+        * The default IMU type shown will reflect the actual unit in this Hub; fix this only if it was incorrectly modified. Your IMU OpModes require a correct choice here.
+          * If you don't know which type of IMU is in your control hub, do the following
+            * 
