@@ -12,9 +12,8 @@
       *         localizer = new DriveLocalizer(); (CINDY: try with this first)
       * Since we are using 2 DEAD WHEELS, we should change it to 
       *         localizer = new TwoDeadWheelLocalizer(hardwareMap, lazyImu.get(), PARAMS.inPerTick)
-      * The code expects the parallel, forward-pointing encoder to be named "par" and the perpendicular one to be named "perp".
-      * If you choose to use dead wheels, drive encoders are not needed, and those encoder ports can be used for dead wheel encoders. You can change the names in TwoDeadWheelLocalizer/ThreeDeadWheelLocalizer to reflect the motor names of the slots the encoders were connected to.
-      * Note that, for [technical reasons](https://blog.eeshwark.com/robotblog/rev-hub-quadrature), ports 0 and 3 on REV hubs are more accurate at high speeds and should be used for the parallel dead wheels.
+      * The code expects the parallel, forward-pointing deadwheel encoder to be named "par" and the perpendicular one to be named "perp".  For more info about these dead wheels, see the documentation below.
+  
 
 
 # Update right side of DRIVE_CLASS below if your drive train is not a mechanum drive train (e.g., if it is a TankDrive.class
@@ -27,7 +26,8 @@
 * Make sure you configure the phone to specify the wheels (frontRight, backRight, fromtLeft, backLeft) and the imu which is on the hub (revhub and/or control hub)
   * MecanumDrive: The class assumes your four wheel motors are named "leftFront", "leftBack", "rightBack", and "rightFront" and your IMU is named "imu" (see NOTE below for motors whose encoder ports are used for deadwheels)
     * Reference: [RoadRunner V1 Tuning - see Drive Classes section](https://rr.brott.dev/docs/v1-0/tuning)
-    * IMPORTANT NOTE: According to documentation in Reference above, If you choose to use dead wheels, drive encoders are not needed (i.e., you can unplug the encoder cables from the encoder ports associated with the motors connected to the wheels), and those encoder ports can be used to plug in the dead wheel encoders. You can change the names in TwoDeadWheelLocalizer to reflect the motor names of the slots the encoders were connected to.
+    * IMPORTANT NOTE: According to documentation in Reference above, 
+      * If you choose to use dead wheels, drive encoders are not needed (i.e., you can unplug the encoder cables from the encoder ports associated with the motors connected to the wheels), and those encoder ports can be used to plug in the dead wheel encoders. You can change the names in TwoDeadWheelLocalizer to reflect the motor names of the slots the encoders were connected to.
        * Two (dead) wheel: Change the right-hand-side of localizer = to new TwoDeadWheelLocalizer(hardwareMap, lazyImu.get(), PARAMS.inPerTick). The code expects the parallel, forward-pointing encoder to be named "par" and the perpendicular one to be named "perp".
        * Note that, for [technical reasons](https://blog.eeshwark.com/robotblog/rev-hub-quadrature), ports 0 and 3 on REV hubs are more accurate at high speeds and should be used for the parallel dead wheels.
        * So, I unplugged the leftFront wheel motor encoder from the drive encoder port 0 and plugged in the encoder cable from the "perp" deadwheel and in the phone configuration, changed the leftFront motor name from "leftFront" to "perp" for the ControlHub port 0, rev ultraplanetary hex motor and also updated the name in the MecanumDrive.java file where the 
