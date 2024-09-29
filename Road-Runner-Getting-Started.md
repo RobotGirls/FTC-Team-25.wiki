@@ -15,7 +15,11 @@
     * Robot configuration of the IMU is automatic, and shouldn’t need changes. But here’s how to confirm or rename your configured IMU.
       * Reference: [Configure Imu](https://ftc-docs.firstinspires.org/en/latest/programming_resources/imu/imu.html?highlight=imu#physical-hub-mounting)
       * In a connected DS app, touch the 3-dots icon at top right, then touch Configure Robot. For any new or existing Configuration, touch Control Hub Portal, then select the Hub with the IMU you want to use. Typically this will be the Control Hub
-        * The internal IMU is (always) connected at I2C Bus 0, Port 0
+        * The internal IMU is (always) connected at I2C Bus 0, Port 0. (make sure you name it "imu")
         * The default IMU type shown will reflect the actual unit in this Hub; fix this only if it was incorrectly modified. Your IMU OpModes require a correct choice here.
           * If you don't know which type of IMU is in your control hub, do the following
-            * 
+            * connect your robot to your phone 
+            * set your laptop wifi to the robot direct wifi (e.g., TestRig4)
+            * then for the phone go to the following URL: 192.168.43.1:8080
+               * and go to the manage tab
+  
