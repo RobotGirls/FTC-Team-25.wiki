@@ -7,11 +7,15 @@
   * In MecanumDrive.java, search for TODO and change the following UsbFacingDirection to BACKWARD if the usb ports are facing the back of the Robot
     * public RevHubOrientationOnRobot.UsbFacingDirection usbFacingDirection =
                 RevHubOrientationOnRobot.UsbFacingDirection.FORWARD;
-    * In MecanumDrive.java you can also look at line 248
+
+
+
+
+
+# Start Running Tuning Tests documented in [Road Runner Tuning Guide - Section Drive Classes](https://rr.brott.dev/docs/v1-0/tuning)
+    * In MecanumDrive.java you can also look at line 240
       * Reference: [Road Runner V1 Tuning - see Drive Classes section](https://rr.brott.dev/docs/v1-0/tuning)
       *         localizer = new DriveLocalizer(); (CINDY: try with this first)
-
-# Start Running Tuning Tests documented in [Road Runner Tuning Guide - Section Forward Push Test](https://rr.brott.dev/docs/v1-0/tuning)
       * Since we are using 2 DEAD WHEELS, we should change it to 
       *         localizer = new TwoDeadWheelLocalizer(hardwareMap, lazyImu.get(), PARAMS.inPerTick)
       * The code expects the parallel, forward-pointing deadwheel encoder to be named "par" and the perpendicular one to be named "perp".  For more info about these dead wheels, see the documentation below.
@@ -104,3 +108,5 @@
         // TODO: reverse encoder directions if needed
         //   par.setDirection(DcMotorSimple.Direction.REVERSE);
 
+# Start Running Tuning Tests documented in [Road Runner Tuning Guide - Section Forward Push Test](https://rr.brott.dev/docs/v1-0/tuning)
+* On driver station phone, select ForwardPushTest from Teleop pull-down menu and follow directions from reference above in tuning guide
