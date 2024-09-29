@@ -7,6 +7,15 @@
   * In MecanumDrive.java, search for TODO and change the following UsbFacingDirection to BACKWARD if the usb ports are facing the back of the Robot
     * public RevHubOrientationOnRobot.UsbFacingDirection usbFacingDirection =
                 RevHubOrientationOnRobot.UsbFacingDirection.FORWARD;
+    * In MecanumDrive.java you can also look at line 248
+      * Reference: [Road Runner V1 Tuning - see Drive Classes section](https://rr.brott.dev/docs/v1-0/tuning)
+      *         localizer = new DriveLocalizer(); (CINDY: try with this first)
+      * Since we are using 2 DEAD WHEELS, we should change it to 
+      *         localizer = new TwoDeadWheelLocalizer(hardwareMap, lazyImu.get(), PARAMS.inPerTick)
+      * The code expects the parallel, forward-pointing encoder to be named "par" and the perpendicular one to be named "perp".
+      * If you choose to use dead wheels, drive encoders are not needed, and those encoder ports can be used for dead wheel encoders. You can change the names in TwoDeadWheelLocalizer/ThreeDeadWheelLocalizer to reflect the motor names of the slots the encoders were connected to.
+      * Note that, for [technical reasons](https://blog.eeshwark.com/robotblog/rev-hub-quadrature), ports 0 and 3 on REV hubs are more accurate at high speeds and should be used for the parallel dead wheels.
+
 
 # Update right side of DRIVE_CLASS below if your drive train is not a mechanum drive train (e.g., if it is a TankDrive.class
   * ~/Desktop/FIRST/25-FtcRobotController/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/tuning/TuningOpModes/MecanumDrive.java
@@ -17,9 +26,9 @@
 # Next connect the robot to the driver station
 * Make sure you configure the phone to specify the wheels (frontRight, backRight, fromtLeft, backLeft) and the imu which is on the hub (revhub and/or control hub)
   * MecanumDrive: The class assumes your four wheel motors are named "leftFront", "leftBack", "rightBack", and "rightFront" and your IMU is named "imu".
-    * Reference: [RoadRunner V1 Tuning](https://rr.brott.dev/docs/v1-0/tuning)
+    * Reference: [RoadRunner V1 Tuning - see Drive Classes section](https://rr.brott.dev/docs/v1-0/tuning)
     * Robot configuration of the IMU is automatic, and shouldn’t need changes. But here’s how to confirm or rename your configured IMU.
-      * Reference: [Configure Imu](https://ftc-docs.firstinspires.org/en/latest/programming_resources/imu/imu.html?highlight=imu#physical-hub-mounting)
+      * Reference: [Universal IMU Interface - see Configure Imu section](https://ftc-docs.firstinspires.org/en/latest/programming_resources/imu/imu.html?highlight=imu#physical-hub-mounting)
       * In a connected DS app, touch the 3-dots icon at top right, then touch Configure Robot. For any new or existing Configuration, touch Control Hub Portal, then select the Hub with the IMU you want to use. Typically this will be the Control Hub
         * The internal IMU is (always) connected at I2C Bus 0, Port 0. (make sure you name it "imu")
         * The default IMU type shown will reflect the actual unit in this Hub; fix this only if it was incorrectly modified. Your IMU OpModes require a correct choice here.
