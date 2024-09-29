@@ -9,7 +9,7 @@
                 RevHubOrientationOnRobot.UsbFacingDirection.FORWARD;
 
 # Next connect the robot to the driver station
-* Make sure you configure the phone to specify the wheels (frontRight, backRight, fromtLeft, backLeft) and the imu which is on the 
+* Make sure you configure the phone to specify the wheels (frontRight, backRight, fromtLeft, backLeft) and the imu which is on the hub (revhub and/or control hub)
   * MecanumDrive: The class assumes your four wheel motors are named "leftFront", "leftBack", "rightBack", and "rightFront" and your IMU is named "imu".
     * Reference: [RoadRunner V1 Tuning](https://rr.brott.dev/docs/v1-0/tuning)
     * Robot configuration of the IMU is automatic, and shouldn’t need changes. But here’s how to confirm or rename your configured IMU.
@@ -23,3 +23,17 @@
             * then for the phone go to the following URL: 192.168.43.1:8080
                * and go to the manage tab
   
+# Next connect adb
+  * make sure your laptop is connected to the the direct wifi for your control hub
+  * adb connect 192.168.43.1:5555
+  * then push play to upload your Tuning opmodes to your robot
+    * Reference: [FTC Roadrunner 1.0 Beginner Tutorial](https://www.youtube.com/watch?v=s7j_ja_DWQw)
+
+# Then connect to Dashboard, to help you with your tuning
+  * Reference: [Connect to your FTC Dashboard URL](https://rr.brott.dev/docs/v1-0/tuning)
+  * make sure your driver station phone is connected to your robot
+  * make sure your laptop is connected to the the direct wifi for your control hub
+  * in a browser type in the following URL:
+    * http://192.168.43.1:8080/dash if are using a phone as your Robot Controller:
+    * http://192.168.49.1:8080/dash if you are using the new driver station (NOT the phone!!)
+
