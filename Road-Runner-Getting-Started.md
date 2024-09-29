@@ -25,8 +25,16 @@
 
 # Next connect the robot to the driver station
 * Make sure you configure the phone to specify the wheels (frontRight, backRight, fromtLeft, backLeft) and the imu which is on the hub (revhub and/or control hub)
-  * MecanumDrive: The class assumes your four wheel motors are named "leftFront", "leftBack", "rightBack", and "rightFront" and your IMU is named "imu".
+  * MecanumDrive: The class assumes your four wheel motors are named "leftFront", "leftBack", "rightBack", and "rightFront" and your IMU is named "imu" (see NOTE below for motors whose encoder ports are used for deadwheels)
     * Reference: [RoadRunner V1 Tuning - see Drive Classes section](https://rr.brott.dev/docs/v1-0/tuning)
+    * IMPORTANT NOTE: According to documentation in Reference above, If you choose to use dead wheels, drive encoders are not needed (i.e., you can unplug the encoder cables from the encoder ports associated with the motors connected to the wheels), and those encoder ports can be used to plug in the dead wheel encoders. You can change the names in TwoDeadWheelLocalizer to reflect the motor names of the slots the encoders were connected to.
+       * Two (dead) wheel: Change the right-hand-side of localizer = to new TwoDeadWheelLocalizer(hardwareMap, lazyImu.get(), PARAMS.inPerTick). The code expects the parallel, forward-pointing encoder to be named "par" and the perpendicular one to be named "perp".
+       * Note that, for [technical reasons](https://blog.eeshwark.com/robotblog/rev-hub-quadrature), ports 0 and 3 on REV hubs are more accurate at high speeds and should be used for the parallel dead wheels.
+       * So, I unplugged the leftFront wheel motor encoder from the drive encoder port 0 and plugged in the encoder cable from the "perp" deadwheel and in the phone configuration, changed the leftFront motor name from "leftFront" to "perp" for the ControlHub port 0, rev ultraplanetary hex motor and also updated the name in the MecanumDrive.java file where the 
+         * leftFront = hardwareMap.get(DcMotorEx.class, "perp");
+       * I also unplugged the rightBack wheel motor encoder from the drive encoder port 3 and plugged in the encoder cable from the "par" deadwheel and in the phone configuration, changed the rightBack motor name from "rightBack" to "par" for the ControlHub port 3, rev ultraplanetary hex motor and also updated the name in the MecanumDrive.java file
+         * rightBack = hardwareMap.get(DcMotorEx.class, "par");
+
     * Robot configuration of the IMU is automatic, and shouldn’t need changes. But here’s how to confirm or rename your configured IMU.
       * Reference: [Universal IMU Interface - see Configure Imu section](https://ftc-docs.firstinspires.org/en/latest/programming_resources/imu/imu.html?highlight=imu#physical-hub-mounting)
       * In a connected DS app, touch the 3-dots icon at top right, then touch Configure Robot. For any new or existing Configuration, touch Control Hub Portal, then select the Hub with the IMU you want to use. Typically this will be the Control Hub
