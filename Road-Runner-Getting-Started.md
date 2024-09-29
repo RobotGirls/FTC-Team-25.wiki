@@ -47,6 +47,9 @@
                * and go to the manage tab
   
 # Next connect adb
+  * make sure your phone configuration has been set up correctly for the imu, wheel motors, and dead wheels to the correct ports and make sure that configuration is selected
+    * Currently I am using 'swbot5218' on the phone marked "Main phone java"
+  * make sure that your phone is connected to the robot
   * make sure your laptop is connected to the the direct wifi for your control hub
   * adb connect 192.168.43.1:5555
   * then push play to upload your Tuning opmodes to your robot
@@ -60,3 +63,34 @@
     * http://192.168.43.1:8080/dash if are using a phone as your Robot Controller:
     * http://192.168.49.1:8080/dash if you are using the new driver station (NOT the phone!!)
 
+# Next Check that all the Motors spin in the right direciton
+* Reference: [Road Runner V1 Tuning - see Drive Classes Section](https://rr.brott.dev/docs/v1-0/tuning)
+* Check that the motors spin in the right direction. 
+  * Positive power on all wheels should move the robot forward. 
+  * And if you’re using drive encoders, the ticks recorded should increase in a positive direction.
+  * Once you have made all the changes to MecanumDrive.java and TuningOpMode.java as specified above
+  * Then in Android Studio, do a build (click on the hammer icon) and make sure it builds successfully
+  * If the build is successful, then connect to adb as described above
+  * Then push the tuning opmodes to the Robot 
+  
+# Test that you have configured your Mecanum Wheels to go in the right direction.
+* Reference: [Road Runner V1 Tuning - see Drive Classes Section](https://rr.brott.dev/docs/v1-0/tuning)
+* On your driver station phone, click on the Teleop Opmodes and select MecanumMotorDirectionDebugger
+* Don't forget to connect the gamepad to your phone
+* Now if you tilt your gamepad 45 degrees to the right, you will see the gamepad buttons align with the wheels (i.e., Y is frontRight, B is backRight;  X is frontLeft, A is backLeft
+* Make sure that all the wheels are going forward.  If not, just go to MecanumDrive.java and search for REVERSE and set the wheels that need to be reversed.
+  *     // TODO: reverse motor directions if needed
+        //   leftFront.setDirection(DcMotorSimple.Direction.REVERSE);
+        rightFront.setDirection(DcMotorSimple.Direction.REVERSE);
+        rightBack.setDirection(DcMotorSimple.Direction.REVERSE);
+
+# Test that you have configured your dead wheels Wheels to go in the right direction.
+* Reference: [Road Runner V1 Tuning - see Drive Classes Section](https://rr.brott.dev/docs/v1-0/tuning)
+* On your driver station phone, click on the Teleop Opmodes and select DeadWheelDirectionDebugger
+* then move the dead wheels to make sure that the encoders are increasing appropriately.
+* IMPORTANT: Note that the dead wheel telemetry may not be visible on the driver station phone display because you have to scroll down to see it, so make sure you swipe up so you can see the encoder values for the dead wheels.
+* If the deadwheel encoder values are increasing in the reverse direction when you spin the dead wheels, then reverse their direction in DriverLocalizer() in MecanumDrive();
+  * NOTE: note that in the DriverLocalizer(), leftFront is getting the encoder (which has the deadwheel encoder cable plugged into the encoder port for the leftFront wheel motor)    
+  * leftFront = new OverflowEncoder(new RawEncoder(MecanumDrive.this.leftFront));
+         // TODO: reverse encoders if needed
+         //   leftFront.setDirection(DcMotorSimple.Direction.REVERSE);
