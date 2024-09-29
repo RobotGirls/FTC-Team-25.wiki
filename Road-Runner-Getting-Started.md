@@ -89,8 +89,16 @@
 * On your driver station phone, click on the Teleop Opmodes and select DeadWheelDirectionDebugger
 * then move the dead wheels to make sure that the encoders are increasing appropriately.
 * IMPORTANT: Note that the dead wheel telemetry may not be visible on the driver station phone display because you have to scroll down to see it, so make sure you swipe up so you can see the encoder values for the dead wheels.
-* If the deadwheel encoder values are increasing in the reverse direction when you spin the dead wheels, then reverse their direction in DriverLocalizer() in MecanumDrive();
-  * NOTE: note that in the DriverLocalizer(), leftFront is getting the encoder (which has the deadwheel encoder cable plugged into the encoder port for the leftFront wheel motor)    
-  * leftFront = new OverflowEncoder(new RawEncoder(MecanumDrive.this.leftFront));
+* If the deadwheel encoder values are increasing in the reverse direction when you spin the dead wheels, then reverse their direction in only ONE of TWO possible places, MecanumDrive.java or TwoDeadWheelLocalizer.java :
+  * DriverLocalizer() in MecanumDrive.java
+    * NOTE: note that in the DriverLocalizer(), leftFront is getting the encoder (which has the deadwheel encoder cable plugged into the encoder port for the leftFront wheel motor)    
+    * leftFront = new OverflowEncoder(new RawEncoder(MecanumDrive.this.leftFront));
          // TODO: reverse encoders if needed
          //   leftFront.setDirection(DcMotorSimple.Direction.REVERSE);
+   * TwoDeadWheelLocalizer() constructor in TwoDeadWheelLocalizer.java
+     *  par = new OverflowEncoder(new RawEncoder(hardwareMap.get(DcMotorEx.class, "par")));
+        perp = new OverflowEncoder(new RawEncoder(hardwareMap.get(DcMotorEx.class, "perp")));
+
+        // TODO: reverse encoder directions if needed
+        //   par.setDirection(DcMotorSimple.Direction.REVERSE);
+
