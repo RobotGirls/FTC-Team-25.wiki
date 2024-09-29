@@ -8,6 +8,12 @@
     * public RevHubOrientationOnRobot.UsbFacingDirection usbFacingDirection =
                 RevHubOrientationOnRobot.UsbFacingDirection.FORWARD;
 
+# Update right side of DRIVE_CLASS below if your drive train is not a mechanum drive train (e.g., if it is a TankDrive.class
+  * ~/Desktop/FIRST/25-FtcRobotController/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/tuning/TuningOpModes/MecanumDrive.java
+  * public final class TuningOpModes {
+    // TODO: change this to TankDrive.class if you're using tank
+    public static final Class<?> DRIVE_CLASS = MecanumDrive.class;
+
 # Next connect the robot to the driver station
 * Make sure you configure the phone to specify the wheels (frontRight, backRight, fromtLeft, backLeft) and the imu which is on the hub (revhub and/or control hub)
   * MecanumDrive: The class assumes your four wheel motors are named "leftFront", "leftBack", "rightBack", and "rightFront" and your IMU is named "imu".
