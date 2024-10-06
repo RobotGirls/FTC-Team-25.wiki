@@ -7,6 +7,7 @@
   * In MecanumDrive.java, search for TODO and change the following UsbFacingDirection to BACKWARD if the usb ports are facing the back of the Robot
     * public RevHubOrientationOnRobot.UsbFacingDirection usbFacingDirection =
                 RevHubOrientationOnRobot.UsbFacingDirection.FORWARD;
+    * ![MecanumDrive-usbPortOrientation](https://github.com/odacindy/wiki-images/blob/main/mecanumDrive-usbOrientation.png)
 
 
 # Start Running Tuning Tests documented in [Road Runner Tuning Guide - Section Drive Classes](https://rr.brott.dev/docs/v1-0/tuning)
