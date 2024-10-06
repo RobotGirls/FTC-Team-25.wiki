@@ -143,7 +143,11 @@ https://github.com/odacindy/wiki-images/blob/main/ultraplanetary-HD-hex-motor.pn
               public double perpXTicks = 0.0; // x position of the perpendicular encoder (in tick units)
           }
     * so you have to calculate the parYTicks and the perpXTicks w.r.t. to the center of rotation of the robot and doing the translation from inches to ticks.  
+      * how many inches to the left (+) or right (-) is the parallel dead wheel "par"
+      * how many inches to the front (+) or the back (-) is the perpendicular dead wheel "perp"
       * NOTE: we had inPerTick. and lateralInPerTick. [Elyse's notes on the tuning values](https://docs.google.com/document/d/1IdRTGV7RC-LGz7XCZfFOuxOkxOcx8aR_rKerGTBQCpk/edit)
+        * convert from parY inches to ticks using inPerTick
+        * convert from perpX inches to ticks using lateralInPerTick
 
 
 
