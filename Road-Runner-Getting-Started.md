@@ -133,6 +133,7 @@ https://github.com/odacindy/wiki-images/blob/main/ultraplanetary-HD-hex-motor.pn
 # How to Get Parallel and Perpendicular X/Y positions of Your Deadwheels
   * [Parallel/Perpendicular X/&](https://learnroadrunner.com/dead-wheels.html#two-wheel-odometry)
   * https://github.com/odacindy/wiki-images/blob/main/perpPar-xy-position-deadwheels.png
+    * So, we find the center of rotation of the robot from the bottom. and then get the X,Y position of the deadwheels and put those values into 
 
 
 
