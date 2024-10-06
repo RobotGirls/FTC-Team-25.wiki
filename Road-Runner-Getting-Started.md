@@ -133,7 +133,18 @@ https://github.com/odacindy/wiki-images/blob/main/ultraplanetary-HD-hex-motor.pn
 # How to Get Parallel and Perpendicular X/Y positions of Your Deadwheels
   * [Parallel/Perpendicular X/&](https://learnroadrunner.com/dead-wheels.html#two-wheel-odometry)
   * https://github.com/odacindy/wiki-images/blob/main/perpPar-xy-position-deadwheels.png
-    * So, we find the center of rotation of the robot from the bottom. and then get the X,Y position of the deadwheels and put those values into 
+    * So, we find the center of rotation of the robot from the bottom. and then get the X,Y position of the deadwheels 
+      * https://github.com/odacindy/wiki-images/blob/main/parPerp-XY-tics-inTwoWheelLocalizer.png
+        * X is the forward and back position for the parallel "par" deadwheel (where forward is the positive X direction and backward is the -X direction)
+        * Y is the left/right direction where left is +Y and right is -Y.
+    * public final class TwoDeadWheelLocalizer implements Localizer {
+          public static class Params {
+              public double parYTicks = 0.0; // y position of the parallel encoder (in tick units)
+              public double perpXTicks = 0.0; // x position of the perpendicular encoder (in tick units)
+          }
+    * so you have to calculate the parYTicks and the perpXTicks w.r.t. to the center of rotation of the robot and doing the translation from inches to ticks.  
+      * NOTE: we had inPerTick. and lateralInPerTick. [Elyse's notes on the tuning values](https://docs.google.com/document/d/1IdRTGV7RC-LGz7XCZfFOuxOkxOcx8aR_rKerGTBQCpk/edit)
+
 
 
 
