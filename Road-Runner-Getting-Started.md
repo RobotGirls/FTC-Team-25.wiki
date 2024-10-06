@@ -132,6 +132,7 @@ https://github.com/odacindy/wiki-images/blob/main/ultraplanetary-HD-hex-motor.pn
 
 # How to Get Parallel and Perpendicular X/Y positions of Your Deadwheels
   * [Parallel/Perpendicular X/&](https://learnroadrunner.com/dead-wheels.html#two-wheel-odometry)
+  * https://github.com/odacindy/wiki-images/blob/main/perpPar-xy-position-deadwheels.png
 
 
 
