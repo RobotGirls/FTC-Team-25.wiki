@@ -111,7 +111,14 @@
 # DC Motor Feed Forward
 ![](https://github.com/odacindy/wiki-images/blob/main/DCmotorFeedforward.png)
 
+https://github.com/odacindy/wiki-images/blob/main/ultraplanetary-HD-hex-motor.png
 
+* note for the ultraplanetary HD hex motor, there are 28 ticks per revolution at the motor but then there is a 3:1 and 5:1 gear ratio (see side of the motor for the gear ratio) for a combined 15:1
+  * Therefore, there are 28*3*5 = 420 ticks per revolution
+  * since the Encoder Counts per Revolution At the motor - 28 counts/revolution
+* HD hex motor
+  * Free Speed: 6000 rpm
+  * since the gear ratio is 15:1, then the rpm per revolution is 6000/15 = 400 RPM
 
 #Creating Drive Constant File
 
