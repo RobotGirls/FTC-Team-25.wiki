@@ -112,7 +112,7 @@
 * On driver station phone, select ForwardPushTest from Teleop pull-down menu and follow directions from reference above in tuning guide
 
 # DC Motor Feed Forward
-
+![](https://github.com/odacindy/wiki-images/blob/main/DCmotorFeedforward.png)
 
 #Creating Drive Constant File
 
