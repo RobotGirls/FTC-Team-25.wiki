@@ -8,7 +8,7 @@
     * public RevHubOrientationOnRobot.UsbFacingDirection usbFacingDirection =
                 RevHubOrientationOnRobot.UsbFacingDirection.FORWARD;
 
-
+![](https://github.com/odacindy/wiki-images/blob/main/DCmotorFeedforward.png)
 
 
 
