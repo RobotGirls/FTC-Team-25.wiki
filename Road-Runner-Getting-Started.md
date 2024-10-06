@@ -130,6 +130,8 @@ https://github.com/odacindy/wiki-images/blob/main/ultraplanetary-HD-hex-motor.pn
   * track wheel estimate is "14 inches"
   * Using drive encoders, mark as "no"
 
+# How to Get Parallel and Perpendicular X/Y positions of Your Deadwheels
+  * [Parallel/Perpendicular X/&](https://learnroadrunner.com/dead-wheels.html#two-wheel-odometry)
 
 
 
