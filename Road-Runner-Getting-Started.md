@@ -121,5 +121,15 @@ https://github.com/odacindy/wiki-images/blob/main/ultraplanetary-HD-hex-motor.pn
   * since the gear ratio is 15:1, then the rpm per revolution is 6000/15 = 400 RPM
 
 # Creating Drive Constant File
-  * [DriveConstants file creator](https://learnroadrunner.com/drive-constants.html)
-  * 
+  * [DriveConstants file creator](https://learnroadrunner.com/drive-constants.html). Click on "Configure Me"
+  * https://github.com/odacindy/wiki-images/blob/main/DriveConstant-usingOwnDriveTrain.png
+    * For the "Are you using your own drive train?" select "I'm using my own"
+  * For the "What type of motors are you using?", select "Bare Motor". (Note that we were using ultraplanetary REV HD hex motor" with gear ration 15:1 (which is 3:1, 5:1 for a total of 15:1) see side of motor for gear ratios selected)
+  * For "Gear Ratio (output:input)" put "15:1"
+  * Wheel used is "96 millimeter mecanum" which has a wheel radius of 1.8898 inches
+  * track wheel estimate is "14 inches"
+  * Using drive encoders, mark as "no"
+
+
+
+
