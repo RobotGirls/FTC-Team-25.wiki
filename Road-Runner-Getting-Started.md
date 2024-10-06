@@ -8,9 +8,6 @@
     * public RevHubOrientationOnRobot.UsbFacingDirection usbFacingDirection =
                 RevHubOrientationOnRobot.UsbFacingDirection.FORWARD;
 
-![](https://github.com/odacindy/wiki-images/blob/main/DCmotorFeedforward.png)
-
-
 
 # Start Running Tuning Tests documented in [Road Runner Tuning Guide - Section Drive Classes](https://rr.brott.dev/docs/v1-0/tuning)
     * In MecanumDrive.java you can also look at line 240
@@ -113,6 +110,8 @@
 
 # DC Motor Feed Forward
 ![](https://github.com/odacindy/wiki-images/blob/main/DCmotorFeedforward.png)
+
+
 
 #Creating Drive Constant File
 
