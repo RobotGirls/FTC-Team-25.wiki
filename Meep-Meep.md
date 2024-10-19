@@ -5,3 +5,4 @@
 
 # Meep Meep
 [Katelyn Liu's Meep Meep Presentation](https://docs.google.com/presentation/d/17BiNn_z-lmkmLh1xPc-GO57ygMButC8ZhnAnPiXURGw/edit#slide=id.g2d436ad5691_0_69)
+[Katelyn's RoadRunner Notes](https://docs.google.com/document/d/1uNSMKezSNGRGkz5Rx3LGeB_OZaMLQsvTahDExq8fM4k/edit?tab=t.0)
