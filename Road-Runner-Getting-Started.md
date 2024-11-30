@@ -151,5 +151,7 @@ https://github.com/odacindy/wiki-images/blob/main/ultraplanetary-HD-hex-motor.pn
         * convert from perpX inches to ticks using lateralInPerTick
 
 
-
+# Troubleshooting
+* If you try to run Lateral Ramp Logger or Angular Ramp Logger and get a red Type Error
+* Then run the DeadWheel debugger, which will likely spit out that the firmware needs to be updated
 
