@@ -154,5 +154,5 @@ https://github.com/odacindy/wiki-images/blob/main/ultraplanetary-HD-hex-motor.pn
 # Troubleshooting
 * If you try to run Lateral Ramp Logger or Angular Ramp Logger and get a red Type Error
 * Then run the DeadWheel debugger, which will likely spit out that the firmware needs to be updated. Update it if necessary.
-* If that doesn't fix the issue, then get rid of the //sdcard/RoadRunner directory using adb since there could be old file timestamps
+* If that doesn't fix the issue, then get rid of the //sdcard/RoadRunner directory using adb since there could be old file timestamps (look at second from last comment in this issue https://github.com/acmerobotics/road-runner-quickstart/issues/345 indicating that there may be a time stamping issue, so remove the RoadRunner directory)
 
