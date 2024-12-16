@@ -156,3 +156,8 @@ https://github.com/odacindy/wiki-images/blob/main/ultraplanetary-HD-hex-motor.pn
 * Then run the DeadWheel debugger, which will likely spit out that the firmware needs to be updated. Update it if necessary.
 * If that doesn't fix the issue, then get rid of the //sdcard/RoadRunner directory using adb since there could be old file timestamps (look at second from last comment in this issue https://github.com/acmerobotics/road-runner-quickstart/issues/345 indicating that there may be a time stamping issue, so remove the RoadRunner directory)
 
+# Useful Trajectory Links
+![image](https://github.com/user-attachments/assets/aa8548fa-aef7-4928-afce-16b49de5f322)
+
+[Building a Trajectory](https://learnroadrunner.com/trajectories.html#building-a-trajectory)
+[Trajectories vs Paths](https://learnroadrunner.com/trajectories.html#trajectories-vs-paths)
