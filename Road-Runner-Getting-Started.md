@@ -1,4 +1,3 @@
-# Assume we have already integrated RoadRunner into team-number-FtcRobotController
 * [Useful Mentor Info (includes integrating RoadRunner into team-number-FtcRobotController](https://github.com/RobotGirls/FTC-Team-25/wiki/Useful-Mentor-Info)
 
 # Update Orientation of Control Hub on Robot
@@ -161,3 +160,4 @@ https://github.com/odacindy/wiki-images/blob/main/ultraplanetary-HD-hex-motor.pn
 
 [Building a Trajectory](https://learnroadrunner.com/trajectories.html#building-a-trajectory)
 [Trajectories vs Paths](https://learnroadrunner.com/trajectories.html#trajectories-vs-paths)
+[Centerstage Autonomous Example](https://rr.brott.dev/docs/v1-0/guides/centerstage-auto/)# Assume we have already integrated RoadRunner into team-number-FtcRobotController
