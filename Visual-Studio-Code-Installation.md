@@ -1,5 +1,6 @@
 # Download Visual Studio
 * Reference: [How to set up Java in Visual Studio Code](https://www.google.com/search?q=youtube+vscode+installation+for+java&rlz=1C5MACD_enUS1059US1061&oq=youtube+vscode+installation+for+java&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRhA0gEJMjAxODJqMGo5qAIAsAIA&sourceid=chrome&ie=UTF-8#kpvalbx=_vOkSZqKLJc7ekPIP3cmYeA_32)
+  * [youtube video to download and setup VScode](https://www.youtube.com/watch?v=qTaZO_Ou7Zo)
 * [Visual Studio Download](https://code.visualstudio.com)
   * ![image](https://github.com/RobotGirls/FTC-Team-25/assets/22385447/bf696ba1-abb8-4e13-9c8f-a65b86d74e69)
 * To set Color theme
