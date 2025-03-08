@@ -15,13 +15,13 @@ To see the path of the directory (folder) you're currently in:
 ~~~
 $ pwd
 ~~~
-- You should get a line of output that tells you the path. If you've just opened a new terminal, this path is usually your home directory.
+- pwd is short for 'print working directory'. You should get a line of output that tells you the path. If you've just opened a new terminal, this path is usually your home directory.
 
 To see the contents of the directory you're in:
 ~~~
 $ ls
 ~~~
-- Variations of this command include `ls -a` or `ls -al`. Try them out and note the differences in output.
+- ls is short for 'list' and list the files and directories in your current directory.  Variations of this command include `ls -a` or `ls -al`. Try them out and note the differences in output.
 
 Let's create a new directory:
 ~~~
@@ -42,7 +42,7 @@ Let's navigate into this new directory you just created:
 ~~~
 $ cd ./test_dir
 ~~~
-Print out the path of the directory you're in:
+'cd' is short for 'change directory'. Print out the path of the directory you're in:
 ~~~
 $ pwd
 ~~~
