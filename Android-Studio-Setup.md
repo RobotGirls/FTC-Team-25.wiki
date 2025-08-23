@@ -1,5 +1,9 @@
 # Notes for 2025-2026 season
 * JDK version must be 17
+  * Settings->Build,Execution,Deployment->Build tools->gradle.
+  * JetBrains Runtime 17
+  * Add JAVA_HOME to env variables
+  * Add %JAVA_HOME%\bin to PATH
 * file->Project STructure
   * Android Gradle Plugin Version 8.5.2 (go to 3 vertical dots on the side)
   * Gradle version 8.7
