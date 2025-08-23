@@ -1,3 +1,10 @@
+# Notes for 2025-2026 season
+* JDK version must be 17
+* file->Project STructure
+  * Android Gradle Plugin Version 8.5.2 (go to 3 vertical dots on the side)
+  * Gradle version 8.7
+  
+
 # How to install JDK and Android Studio
 1. Check the list of system requirements on the [Android developer’s website](https://developer.android.com/studio/install) to verify that your system satisfies the list of minimum requirements 
 1. [Android Studio Download](https://developer.android.com/studio)
