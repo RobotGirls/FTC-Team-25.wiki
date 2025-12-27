@@ -155,6 +155,10 @@ https://github.com/odacindy/wiki-images/blob/main/ultraplanetary-HD-hex-motor.pn
 * Then run the DeadWheel debugger, which will likely spit out that the firmware needs to be updated. Update it if necessary.
 * If that doesn't fix the issue, then get rid of the //sdcard/RoadRunner directory using adb since there could be old file timestamps (look at second from last comment in this issue https://github.com/acmerobotics/road-runner-quickstart/issues/345 indicating that there may be a time stamping issue, so remove the RoadRunner directory)
 
+* If you get a red "0 != [number]" error after running Angular Ramp Logger, make sure you are on the correct URL for the test you are running. If you are using dead wheels versus encoders, note that the URL is different: 
+* http://192.168.43.1:8080/tuning/dead-wheel-angular-ramp.html for deadwheels
+* http://192.168.43.1:8080/tuning/drive-encoder-angular-ramp.html for encoders
+
 # Useful Trajectory Links
 ![image](https://github.com/user-attachments/assets/aa8548fa-aef7-4928-afce-16b49de5f322)
 
