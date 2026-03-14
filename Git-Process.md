@@ -7,12 +7,6 @@ Formatting note: items in the `gray boxes` are meant to be typed or pasted into 
 At the start of a standard meeting, where you are working on a feature that you or someone else was working on last time, follow these steps:
 
 1. Open your terminal. This can be the terminal program on a Mac or Git Bash on a PC.
-1. If you are working on a modification to Terkel, check out the correct branch for Terkel. Note: Most of the time, you will not be making updates to Terkel so these steps can be skipped.
-    1. Type: `goterkel`
-    1. Perform a `git fetch`
-    1. Ensure you are on the right branch by `git checkout <branch name>`
-    1. Perform a `git status`
-    1. If you are not up to date, perform a `git pull`
 1. Check out the correct branch for your team code.
     1. Depending on the team, type `go25` or `go5218`
     1. Perform a `git fetch`
@@ -26,16 +20,6 @@ At the start of a standard meeting, where you are working on a feature that you 
 At the end of each meeting, you should push the latest version of your code. This is to ensure that your progress isn't lost if you're not the next person to work on the code (for example, if you can't make the next meeting) or if something happens to your computer (computers have died mid-season before).
 
 1. Open your terminal. This can be the terminal program on a Mac or Git Bash on a PC.
-1. If you are working on a modification to Terkel, check out the correct branch for Terkel. Note: Most of the time, you will not be making updates to Terkel so these steps can be skipped.
-    1. Type: `goterkel`
-    1. Perform a `git fetch`
-    1. Ensure you are on the right branch by `git checkout <branch name>`
-    1. Perform a `git status`
-    1. Add the files you have worked on with `git add <file>`
-        1. Repeat this step for as many files as you have changed
-    1. Write a commit message that tells us what you changed in these files. Good commit messages are short and specific. For example: "Created wrapper class for HuskyLens Camera" or "Updated ColorSensorTask to include a getColors function"
-        1. `git commit -m "<Commit message inside the quotes>"`
-    1. Push your changes with `git push`
 1. Check out the correct branch for your team code.
     1. Depending on the team, type `go25` or `go5218`
     1. Perform a `git fetch`
@@ -53,7 +37,7 @@ At the end of each meeting, you should push the latest version of your code. Thi
 When you want to start on a new feature for your code, there are several steps.
 
 1. Open a GitHub Issue in the appropriate repository where you will be making the changes.
-    1. This could be in your team code repository (FTC-Team-25 and FTC-Team-5218, respectively) if you are updating a Teleop or Autonomous, or in Terkel if you are updating how a class works/making a new class.
+    1. This could be in your team code repository (FTC-Team-25 and FTC-Team-5218, respectively) if you are updating a Teleop or Autonomous.
     1. In your web browser, navigate to the correct repo, and click on "Issues" at the top of the page.
     1. Click on the green "New Issue" button on the right side of the page.
     1. Give your issue a descriptive title. Some examples include "Implement Autonomous path for position 1" or "Add drone-launching servo control code"
@@ -63,7 +47,7 @@ When you want to start on a new feature for your code, there are several steps.
     1. On the right side of the screen, there is a field called "Assignees," and a little gear icon next to it. If you're going to start work on this soon, assign yourself.
 1. Update your local master branch.
     1. Open your terminal. This can be the terminal program on a Mac or Git Bash on a PC.
-    1. Navigate to the correct repo. This can be `goterkel`, `go25`, or `go5218`, depending on the repo you are working on.
+    1. Navigate to the correct repo. This can be `go25`, or `go5218`, depending on the repo you are working on.
     1. Perform a `git fetch`
     1. `git checkout master`
     1. Perform a `git status`
@@ -80,7 +64,7 @@ When your new feature is working, you are ready to merge it back into the main b
 1. Make sure your latest changes are committed and pushed! See the Meeting End steps for how to push if you need them.
 1. Make sure your local master branch is up to date.
     1. Open your terminal. This can be the terminal program on a Mac or Git Bash on a PC.
-    1. Navigate to the correct repo. This can be `goterkel`, `go25`, or `go5218`, depending on the repo you are working on.
+    1. Navigate to the correct repo. This can be `go25`, or `go5218`, depending on the repo you are working on.
     1. Perform a `git fetch`
     1. `git checkout master`
     1. Perform a `git status`
