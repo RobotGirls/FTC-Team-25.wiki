@@ -76,3 +76,6 @@ Also to be added: information from RNRR Software Training website
 - phone and webcam stuff
 - 2021 notes
 - Roster and Other RNRR Info
+
+If you forget:
+- [How to push/commit in GitBash]()
